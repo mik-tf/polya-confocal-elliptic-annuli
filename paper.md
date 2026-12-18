@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet Laplacian; confocal elliptic annuli; Mathieu functions; computer-assisted proof; Lean 4.
 
-*Version 1.0, 2026-12-18. A DOI will be assigned on archival release. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-18. A DOI will be assigned on archival release. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -388,7 +388,7 @@ Pólya's inequality (P) holds for every frequency $k\ge0$ on the confocal ellipt
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/polya-confocal-elliptic-annuli; the archived DOI is added in version 1.0.1. The repository contains:
+The code and data are archived at https://github.com/mik-tf/polya-confocal-elliptic-annuli (DOI: 10.5281/zenodo.25392296). The repository contains:
 
 - `code/`: the C99 certificates for the thin limit, the tail and the finite windows, the Python drivers and the coverage script;
 - `code/data`: the window plans, the tail box tables and the certificate outputs, with the SHA-256 digests of Section 6;
