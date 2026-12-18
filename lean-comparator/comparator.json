@@ -1,0 +1,26 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PolyaConfocal.area_mono",
+    "PolyaConfocal.weyl_mono",
+    "PolyaConfocal.nu_integral_identity",
+    "PolyaConfocal.mathieu_count_mono",
+    "PolyaConfocal.box_lemma",
+    "PolyaConfocal.fixed_mu1_master",
+    "PolyaConfocal.box2d_master",
+    "PolyaConfocal.thin_two_regime",
+    "PolyaConfocal.Stitch.hPieces_cover",
+    "PolyaConfocal.Stitch.tailBoxes075_cover",
+    "PolyaConfocal.Stitch.box2d_segs_cover",
+    "PolyaConfocal.Stitch.box2d_tail_margin",
+    "PolyaConfocal.witness_fixed_mu1_Q",
+    "PolyaConfocal.witness_box2d_Q"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

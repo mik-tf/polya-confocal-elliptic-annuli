@@ -1,0 +1,52 @@
+pass8_radial_olver_schwarzian_bridge_cert: tau_TP<=0.255761394 (Pass 7), q-cells ratio 1.1 on [0.001,1e+16] + tail
+P1 Ai(1.5) in [7.174949700809e-02, 7.174949700812e-02]
+P1 Ai(2.0) in [3.492413042325e-02, 3.492413042330e-02]
+P1 Ai(2.5) in [1.572592338043e-02, 1.572592338051e-02]
+P1 Ai(3.0) in [6.591139357366e-03, 6.591139357553e-03]
+P1 Ai(4.0) in [9.515638504674e-04, 9.515638519311e-04]
+P2 mu2=0.01 check: Pass 7 scan at tau_TP gives delta0 = 0.007724999
+P1 mu2=0.01 H=0.0005 tau*(H)<=0.316834703 cells=462 windowed-wins=341 worst q>=1.149e+13
+P1 mu2=0.01 H=0.001  tau*(H)<=0.375293453 cells=462 windowed-wins=339 worst q>=8.765e+11
+P1 mu2=0.01 H=0.002  tau*(H)<=0.515090912 cells=462 windowed-wins=272 worst q>=8.090e+10
+P2 mu2=0.01 dh=2.50e-05 delta0_uncond=0.001875000 at tau*=0.493748593
+P2 mu2=0.1  check: Pass 7 scan at tau_TP gives delta0 = 0.043999999
+P1 mu2=0.1  H=0.0005 tau*(H)<=0.263049873 cells=462 windowed-wins=439 worst q>=8.633e+12
+P1 mu2=0.1  H=0.001  tau*(H)<=0.270518571 cells=462 windowed-wins=439 worst q>=5.442e+11
+P1 mu2=0.1  H=0.002  tau*(H)<=0.283315842 cells=462 windowed-wins=439 worst q>=3.774e+10
+P1 mu2=0.1  H=0.005  tau*(H)<=0.317808713 cells=462 windowed-wins=437 worst q>=1.110e+09
+P1 mu2=0.1  H=0.01   tau*(H)<=0.376139398 cells=462 windowed-wins=435 worst q>=8.466e+07
+P1 mu2=0.1  H=0.02   tau*(H)<=0.517381138 cells=462 windowed-wins=366 worst q>=7.814e+06
+P2 mu2=0.1  dh=2.50e-04 delta0_uncond=0.013999999 at tau*=0.427514574
+P2 mu2=0.5  check: Pass 7 scan at tau_TP gives delta0 = 0.022999999
+P1 mu2=0.5  H=0.0005 tau*(H)<=0.255898629 cells=462 windowed-wins=460 worst q>=5.897e+12
+P1 mu2=0.5  H=0.001  tau*(H)<=0.258716608 cells=462 windowed-wins=460 worst q>=3.717e+11
+P1 mu2=0.5  H=0.002  tau*(H)<=0.263256657 cells=462 windowed-wins=460 worst q>=2.130e+10
+P1 mu2=0.5  H=0.005  tau*(H)<=0.274302739 cells=462 windowed-wins=460 worst q>=5.695e+08
+P1 mu2=0.5  H=0.01   tau*(H)<=0.290451876 cells=462 windowed-wins=460 worst q>=3.949e+07
+P1 mu2=0.5  H=0.02   tau*(H)<=0.319383728 cells=462 windowed-wins=460 worst q>=2.739e+06
+P2 mu2=0.5  dh=2.50e-04 delta0_uncond=0.016999999 at tau*=0.311121914
+P2 mu2=1    check: Pass 7 scan at tau_TP gives delta0 = 0.019999999
+P1 mu2=1    H=0.0005 tau*(H)<=0.255761398 cells=462 windowed-wins=460 worst q>=0.000e+00
+P1 mu2=1    H=0.001  tau*(H)<=0.257669905 cells=462 windowed-wins=460 worst q>=1.433e+11
+P1 mu2=1    H=0.002  tau*(H)<=0.261560452 cells=462 windowed-wins=460 worst q>=9.035e+09
+P1 mu2=1    H=0.005  tau*(H)<=0.270769199 cells=462 windowed-wins=460 worst q>=2.415e+08
+P1 mu2=1    H=0.01   tau*(H)<=0.283797365 cells=462 windowed-wins=460 worst q>=1.675e+07
+P1 mu2=1    H=0.02   tau*(H)<=0.307252739 cells=462 windowed-wins=460 worst q>=1.161e+06
+P2 mu2=1    dh=2.50e-04 delta0_uncond=0.015999999 at tau*=0.298146771
+P2 mu2=2    check: Pass 7 scan at tau_TP gives delta0 = 0.019499999
+P1 mu2=2    H=0.0005 tau*(H)<=0.255761405 cells=462 windowed-wins=460 worst q>=0.000e+00
+P1 mu2=2    H=0.001  tau*(H)<=0.257463849 cells=462 windowed-wins=460 worst q>=1.937e+10
+P1 mu2=2    H=0.002  tau*(H)<=0.261268194 cells=462 windowed-wins=460 worst q>=1.221e+09
+P1 mu2=2    H=0.005  tau*(H)<=0.270329442 cells=462 windowed-wins=460 worst q>=3.264e+07
+P1 mu2=2    H=0.01   tau*(H)<=0.282972153 cells=462 windowed-wins=460 worst q>=2.263e+06
+P1 mu2=2    H=0.02   tau*(H)<=0.305802744 cells=462 windowed-wins=460 worst q>=1.569e+05
+P2 mu2=2    dh=2.50e-04 delta0_uncond=0.015749999 at tau*=0.296363885
+P2 mu2=3    check: Pass 7 scan at tau_TP gives delta0 = 0.019499999
+P1 mu2=3    H=0.0005 tau*(H)<=0.255761423 cells=462 windowed-wins=460 worst q>=0.000e+00
+P1 mu2=3    H=0.001  tau*(H)<=0.257456309 cells=462 windowed-wins=460 worst q>=2.617e+09
+P1 mu2=3    H=0.002  tau*(H)<=0.261256666 cells=462 windowed-wins=460 worst q>=1.650e+08
+P1 mu2=3    H=0.005  tau*(H)<=0.270326736 cells=462 windowed-wins=460 worst q>=4.411e+06
+P1 mu2=3    H=0.01   tau*(H)<=0.282964398 cells=462 windowed-wins=460 worst q>=3.058e+05
+P1 mu2=3    H=0.02   tau*(H)<=0.305794816 cells=462 windowed-wins=460 worst q>=2.121e+04
+P2 mu2=3    dh=2.50e-04 delta0_uncond=0.015749999 at tau*=0.296316301
+nfail = 0

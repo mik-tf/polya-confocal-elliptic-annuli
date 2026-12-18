@@ -1,0 +1,6 @@
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+build pass18_thin_limit_fixed_mu1_cert -O0 fma_count=0
+build pass18_thin_limit_fixed_mu1_cert -O2 fma_count=0
+run pass18_thin_limit_fixed_mu1_cert_0_5_0_6 O0==O2 stdout sha256 identical 53ddb13224cb0e2ca5cbce370757db0f31bf700372c8edf50bf8308b49c40e3f (3164 bytes)
+archived pass18_thin_limit_fixed_mu1_cert_0_5_0_6 stdout == data/pass18_goal1_mu1_050_060_O0.txt
+BUILD_CERTS (--thin): ALL PASS

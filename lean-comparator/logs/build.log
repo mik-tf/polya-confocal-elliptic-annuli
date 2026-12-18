@@ -1,0 +1,24 @@
+info: polya_confocal: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/16] Built PolyaConfocal.OrderedField (1.6s)
+✔ [4/16] Built PolyaConfocal.Geometry (512ms)
+✔ [6/16] Built PolyaConfocal.Stitch (620ms)
+✔ [8/16] Built PolyaConfocal.Spectral (479ms)
+✔ [10/16] Built PolyaConfocal.MasterAssembly (646ms)
+✔ [12/16] Built PolyaConfocal.Witness (447ms)
+ℹ [14/16] Built PolyaConfocal (342ms)
+info: PolyaConfocal.lean:13:0: 'PolyaConfocal.area_mono' does not depend on any axioms
+info: PolyaConfocal.lean:14:0: 'PolyaConfocal.weyl_mono' does not depend on any axioms
+info: PolyaConfocal.lean:15:0: 'PolyaConfocal.nu_integral_identity' does not depend on any axioms
+info: PolyaConfocal.lean:16:0: 'PolyaConfocal.mathieu_count_mono' does not depend on any axioms
+info: PolyaConfocal.lean:17:0: 'PolyaConfocal.box_lemma' does not depend on any axioms
+info: PolyaConfocal.lean:18:0: 'PolyaConfocal.fixed_mu1_master' does not depend on any axioms
+info: PolyaConfocal.lean:19:0: 'PolyaConfocal.box2d_master' does not depend on any axioms
+info: PolyaConfocal.lean:20:0: 'PolyaConfocal.thin_two_regime' does not depend on any axioms
+info: PolyaConfocal.lean:21:0: 'PolyaConfocal.Stitch.hPieces_cover' does not depend on any axioms
+info: PolyaConfocal.lean:22:0: 'PolyaConfocal.Stitch.tailBoxes075_cover' does not depend on any axioms
+info: PolyaConfocal.lean:23:0: 'PolyaConfocal.Stitch.box2d_segs_cover' does not depend on any axioms
+info: PolyaConfocal.lean:24:0: 'PolyaConfocal.Stitch.box2d_tail_margin' does not depend on any axioms
+info: PolyaConfocal.lean:25:0: 'PolyaConfocal.witness_fixed_mu1_Q' depends on axioms: [propext, Quot.sound]
+info: PolyaConfocal.lean:26:0: 'PolyaConfocal.witness_box2d_Q' depends on axioms: [propext, Quot.sound]
+Build completed successfully (16 jobs).

@@ -1,0 +1,48 @@
+pass12_sharp_radial_turning_rtail_cert: NQ=16384 NP=20000 NA=4000 NT=40 NU=64 NCELL=128 NB=4000 tau_TP=0.255761394
+== annulus (0.500, 1.500) ==
+Q1 P(-2) in [0.511891167, 0.511910661]  Delta/pi in [0.511900913, 0.511900914]
+Q1 P(0) in [0.456411738, 0.456433468]
+Q1 P(1.75) in [0.399131299, 0.399156223]
+Q1 P(2) in [0.389847946, 0.389873542]
+Q1 P(2.25) in [0.380145134, 0.380171512]
+L  boxes=20096  x* from 0.273438  inf phi >= -0.164132733  sup phi <= 0.043090181  Zmax <= 2.444803029
+L  tau_T(k) = tau_TP + delta sqrt(Zmax + delta/lambda^2)/(pi lambda), lambda = k/2
+L  tau* = tau_T(65) <= 0.258275003   (Pass 8/9 value 30.68)
+L  tau_T(1000) <= 0.255924774  tau_T(10^6) <= 0.255761558
+L  rows below alpha_min=2.306600655: tau_O <= 0.249064409 <= tau*
+Q2 c_avg(tau*) in [0.370726166, 0.371340127]  POSITIVE (certified)
+Q3 c_avg > 0 certified for every tau_T <= 0.386415; tau* IS inside
+Q4 envelope threshold at tau*: k_e <= 5.976315179
+R  grid points=2077  alpha_T=19.130000  St <= 3.037854341  c1 in [3.086161269, 3.086161270]
+R  K=65 m=6: constants not certified at this K
+R  K=65 m=7: constants not certified at this K
+R  K=65 m=8: constants not certified at this K
+R  K=65 m=9: constants not certified at this K
+R  K=65 m=10: constants not certified at this K
+R  K=100 m=6: constants not certified at this K
+R  K=100 m=7: constants not certified at this K
+R  K=100 m=8: constants not certified at this K
+R  K=100 m=9: constants not certified at this K
+R  K=100 m=10: constants not certified at this K
+R  K* = 273  eta = 2^-6
+R  c_avg(tau*) - c_z >= 0.359081339  c_z <= 0.011644827  (zone half width D0 = 0.125)
+R  R1 = R1a + R1b <= 1.145562922 + 0.560585249 = 1.706148171
+R  R0 = (mid + jump)/8 + St + Rz <= (72.647238468 + 9.666320960)/8 + 3.037854341 + 18.062898780 = 31.389948049
+R  eps0 <= 0.481774446  eps1 >= 0.982818254  f(K*) >= 55.571211394
+R  CERTIFIED: W - N >= 0.359081339 k - 1.706148171 k^(1/3) - 31.389948049 > 0 for every k >= 273
+== annulus (0.100, 1.000) ==
+Q1 P(-2) in [0.342190237, 0.342197946]  Delta/pi in [0.342194091, 0.342194092]
+Q1 P(0) in [0.273884205, 0.273893622]
+Q1 P(1.75) in [0.189757172, 0.189770525]
+Q1 P(2) in [0.171267359, 0.171282759]
+Q1 P(2.25) in [0.148166499, 0.148182948]
+L  boxes=13920  x* from 0.062500  inf phi >= -14.815281916  sup phi <= 0.037746610  Zmax <= 1.394209612
+L  tau_T(k) = tau_TP + delta sqrt(Zmax + delta/lambda^2)/(pi lambda), lambda = k/2
+L  tau* = tau_T(65) <= 0.427953959   (Pass 8/9 value 30.68)
+L  tau_T(1000) <= 0.266898269  tau_T(10^6) <= 0.255772531
+L  rows below alpha_min=2.015645355: tau_O <= 0.430983847 NOT <= tau*
+Q2 c_avg(tau*) in [-0.191894236, -0.191150244]  not certified positive
+Q3 c_avg > 0 certified for every tau_T <= 0.297787; tau* is NOT inside
+Q4 envelope threshold at tau*: k_e <= 102.270282497
+O  INFORMATION ONLY: tau_O(2) >= 0.391896501 > 0.297787, so rows near the separatrix alpha = 2 need the Langer bound, and that bound degenerates as x* -> 0 (f gets a double zero); not closed
+nfail = 0

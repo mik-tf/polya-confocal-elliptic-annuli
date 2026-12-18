@@ -1,0 +1,10 @@
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+build pass14_box_langer_tail_cert -O0 fma_count=0
+build pass14_box_langer_tail_cert -O2 fma_count=0
+build pass15_box_finite_window_cert -O0 fma_count=0
+build pass15_box_finite_window_cert -O2 fma_count=0
+run pass15_box_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 O0==O2 stdout sha256 identical 301f3e36022b4c7fb6b6c714deefcc1d063a5a59f69641c3ad0c55859fa734be (6072 bytes)
+archived pass15_box_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k0_64_O2.txt
+run pass14_box_langer_tail_cert_0_49995_0_50005_0_99994_1_00006 O0==O2 stdout sha256 identical 3512fe6982f321230f13520808ad1277307ad697854f2ede14eee54f11caac79 (2533 bytes)
+archived pass14_box_langer_tail_cert_0_49995_0_50005_0_99994_1_00006 stdout == data/pass15_box_tail_O2.txt
+BUILD_CERTS (--box): ALL PASS

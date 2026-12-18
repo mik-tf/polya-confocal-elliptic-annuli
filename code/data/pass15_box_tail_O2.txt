@@ -1,0 +1,24 @@
+pass14_box_langer_tail_cert: NQ=16384 NP=20000 NA=4000 NT=40 NU=64 NCELL=128 NB=4000 tau_TP=0.255761394
+== box mu1 in [0.499950, 0.500050], h in [0.999940, 1.000060] ==
+Q1 P(-2) in [0.511790860, 0.512010982]  Delta/pi in [0.511800603, 0.512001232]
+Q1 P(0) in [0.456319208, 0.456526014]
+Q1 P(1.75) in [0.399047042, 0.399240497]
+Q1 P(2) in [0.389765107, 0.389956399]
+Q1 P(2.25) in [0.380063827, 0.380252837]
+Q3 c_avg > 0 certified for every tau <= 0.386063
+L  x0=0.468750 boxes=17157 delta <= 0.075521075 Zmax <= 2.245399503 tau_T(65) <= 0.256869774 tau_O(alpha_min) <= 0.382409190 rows below not covered
+L  x0=0.453125 boxes=17415 delta <= 0.080295183 Zmax <= 2.263754485 tau_T(65) <= 0.256944649 tau_O(alpha_min) <= 0.352059878 rows below not covered
+L  x0=0.437500 boxes=17673 delta <= 0.085367129 Zmax <= 2.281705629 tau_T(65) <= 0.257024370 tau_O(alpha_min) <= 0.331100084 rows below not covered
+L  x0=0.421875 boxes=17931 delta <= 0.090758394 Zmax <= 2.299251315 tau_T(65) <= 0.257109286 tau_O(alpha_min) <= 0.315281111 rows below not covered
+L  x0=0.406250 boxes=18189 delta <= 0.096492320 Zmax <= 2.316389483 tau_T(65) <= 0.257199775 tau_O(alpha_min) <= 0.302712547 rows below not covered
+L  x0=0.390625 boxes=18447 delta <= 0.102594297 Zmax <= 2.333117609 tau_T(65) <= 0.257296249 tau_O(alpha_min) <= 0.292386981 rows below not covered
+L  x0=0.375000 boxes=18705 delta <= 0.109137345 Zmax <= 2.349432669 tau_T(65) <= 0.257399837 tau_O(alpha_min) <= 0.283703745 rows below not covered
+L  x0=0.359375 boxes=18963 delta <= 0.116114348 Zmax <= 2.365331107 tau_T(65) <= 0.257510471 tau_O(alpha_min) <= 0.276275918 rows below not covered
+L  x0=0.343750 boxes=19221 delta <= 0.123559014 Zmax <= 2.380808788 tau_T(65) <= 0.257628695 tau_O(alpha_min) <= 0.269839767 rows below not covered
+L  x0=0.328125 boxes=19479 delta <= 0.131510302 Zmax <= 2.395860956 tau_T(65) <= 0.257755135 tau_O(alpha_min) <= 0.264207592 rows below not covered
+L  x0=0.312500 boxes=19737 delta <= 0.140012999 Zmax <= 2.410482184 tau_T(65) <= 0.257890509 tau_O(alpha_min) <= 0.259241185 rows below not covered
+L  x0=0.296875 boxes=19995 delta <= 0.149150654 Zmax <= 2.424666307 tau_T(65) <= 0.258036128 tau_O(alpha_min) <= 0.254835958 ok
+Q2 c_avg(tau*) in [0.370532475, 0.372882797]
+R  CERTIFIED: W - N >= 0.358887648 k - 1.707207681 k^(1/3) - 33.527397477 > 0 for every k >= 275 (eta = 2^-6)
+BOX mu1=[0.499950,0.500050] h=[0.999940,1.000060] x0=0.296875 delta=0.149151 tau*=0.258036 tc=0.386063 K*=275 c'=0.358888 R1=1.707208 R0=33.527397 CERTIFIED
+nfail = 0

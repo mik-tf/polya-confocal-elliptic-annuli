@@ -1,0 +1,15 @@
+pass10_wpp_obstruction_cert: NQ=16384, tau_TP<=0.255761394
+P1 I(0.5) in [5.356275653, 5.356508256]  I(1.5) in [14.088325012, 14.088410582]
+P2 for ALL tau>=1/4, E_row>=0: alpha(0.5,1.5) <= -0.268598516  (< 0: W'' gives no R_tail)
+P2 alpha>0 even at E_row=0 needs tau < I(0.5)/(2 I(1.5)) <= 0.190104511  (radial tau >= 0.25 always)
+P2 alpha <= -1.980036349 at Pass 9 inputs (tau_TP, E_row=3.292826966)
+P2 alpha <= -0.833086365 at tau=0, E_row=3.292826966 (corrected side of Pass 9 line)
+P2 alpha <= -1.036449886 at mission targets (tau=0.25, E_row=1.5)
+P2 alpha <= -0.268598516 at (tau=0.25, E_row=0) [best conceivable]
+P3 mu1=0.1  W'' impossible for mu2>=0.950098 (h>=0.850098); alpha>0 certified up to mu2=0.592676 [tau_TP,E=1.05] and 0.346338 [tau_TP,E=3.29]
+P3 mu1=0.25 W'' impossible for mu2>=1.029297 (h>=0.779297); alpha>0 certified up to mu2=0.711426 [tau_TP,E=1.05] and 0.490234 [tau_TP,E=3.29]
+P3 mu1=0.5  W'' impossible for mu2>=1.225098 (h>=0.725098); alpha>0 certified up to mu2=0.944824 [tau_TP,E=1.05] and 0.743652 [tau_TP,E=3.29]
+P3 mu1=1    W'' impossible for mu2>=1.697510 (h>=0.697510); alpha>0 certified up to mu2=1.446533 [tau_TP,E=1.05] and 1.258301 [tau_TP,E=3.29]
+P3 mu1=2    W'' impossible for mu2>=2.693359 (h>=0.693359); alpha>0 certified up to mu2=2.454102 [tau_TP,E=1.05] and 2.270264 [tau_TP,E=3.29]
+P3 mu1=3    W'' impossible for mu2>=3.693359 (h>=0.693359); alpha>0 certified up to mu2=3.455566 [tau_TP,E=1.05] and 3.271973 [tau_TP,E=3.29]
+nfail = 0

@@ -1,0 +1,8 @@
+pass15_box_finite_window_cert  domain (mu1,mu2)=(0.49995000000000001,1.5000100000000001)  k in [274, 276]  P=1024  SMAX=25  BTOL=1e-08
+  W shape (wmu1,wmu2)=(0.50004999999999999,1.4999899999999999); box B = [0.49995000000000001, 0.50004999999999999] x [1.4999899999999999, 1.5000100000000001]
+  W(k) = k^2 S/8,  S = sinh 2wmu2 - sinh 2wmu1 in [8.842318068590, 8.842318068590]
+  k_report   N_up(k)   W(k) lower   (Mathieu rows used)   block min slack W(q_a) - N_up(q_b)
+  k>=275.00     83259     83606.2622   (1235)  min slack since last line 222.204244
+  k>=276.00     83849     84196.5526   (1237)  min slack since last line 217.262196
+CERTIFIED: N(k^2) <= W(k) for all 274.000000 <= k <= 276.000000  (q in [18769.000000, 19044.000000], 29 N_up evaluations)
+  last N_up = 83849;  min slack W(q_a) - N_up(q_b) over steps with N_up > 0: 217.262196 at k=275.030799

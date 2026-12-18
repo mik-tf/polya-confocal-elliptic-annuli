@@ -1,0 +1,55 @@
+pass15_box_finite_window_cert  domain (mu1,mu2)=(0.5,2)  k in [160, 210]  P=2048  SMAX=25  BTOL=1e-08
+  W shape (wmu1,wmu2)=(0.5,2); box B = [0.5, 0.5] x [2, 2]
+  W(k) = k^2 S/8,  S = sinh 2wmu2 - sinh 2wmu1 in [26.114716003484, 26.114716003484]
+  k_report   N_up(k)   W(k) lower   (Mathieu rows used)   block min slack W(q_a) - N_up(q_b)
+  k>=161.00     84529     84843.2539   (1191)  min slack since last line 15.750965
+  k>=162.00     85504     85822.5557   (1199)  min slack since last line 46.513266
+  k>=163.00     86568     86883.4660   (1205)  min slack since last line 62.598141
+  k>=164.00     87551     87862.7679   (1213)  min slack since last line 63.725453
+  k>=165.00     88620     88923.6782   (1219)  min slack since last line 58.852766
+  k>=166.00     89823     90147.8055   (1229)  min slack since last line 72.895204
+  k>=167.00     90814     91127.1074   (1235)  min slack since last line 54.022516
+  k>=168.00     91878     92188.0177   (1241)  min slack since last line 51.107391
+  k>=169.00     92919     93248.9281   (1249)  min slack since last line 1.060167
+  k>=170.00     94062     94391.4469   (1257)  min slack since last line 3.012942
+  k>=171.00     95299     95615.5742   (1265)  min slack since last line 71.748742
+  k>=172.00     96266     96594.8761   (1271)  min slack since last line 66.833617
+  k>=173.00     97653     97982.2203   (1281)  min slack since last line 2.786392
+  k>=174.00     98798     99124.7392   (1287)  min slack since last line 0.305217
+  k>=175.00     99690    100022.4325   (1293)  min slack since last line 8.739167
+  k>=176.00    101003    101328.1683   (1301)  min slack since last line 0.257993
+  k>=177.00    102048    102389.0787   (1309)  min slack since last line 0.168330
+  k>=178.00    103203    103531.5975   (1317)  min slack since last line 4.078668
+  k>=179.00    104582    104918.9418   (1325)  min slack since last line 4.073881
+  k>=180.00    105563    105898.2436   (1331)  min slack since last line 8.809681
+  k>=181.00    106627    106959.1540   (1337)  min slack since last line 1.677581
+  k>=182.00    108012    108346.4983   (1347)  min slack since last line 8.064306
+  k>=183.00    109065    109407.4086   (1353)  min slack since last line 11.498256
+  k>=184.00    110360    110713.1444   (1361)  min slack since last line 4.276494
+  k>=185.00    111681    112018.8802   (1369)  min slack since last line 3.012294
+  k>=186.00    112658    112998.1820   (1375)  min slack since last line 2.880194
+  k>=187.00    114047    114385.5263   (1383)  min slack since last line 4.658432
+  k>=188.00    115348    115691.2621   (1391)  min slack since last line 16.828182
+  k>=189.00    116330    116670.5640   (1397)  min slack since last line 11.262132
+  k>=190.00    117645    117976.2998   (1405)  min slack since last line 4.865832
+  k>=191.00    118946    119282.0356   (1413)  min slack since last line 9.601633
+  k>=192.00    120235    120587.7714   (1421)  min slack since last line 2.035583
+  k>=193.00    121547    121893.5072   (1427)  min slack since last line 20.073233
+  k>=194.00    122514    122872.8090   (1433)  min slack since last line 19.941133
+  k>=195.00    123823    124178.5448   (1441)  min slack since last line 25.809033
+  k>=196.00    125124    125484.2806   (1449)  min slack since last line 33.846683
+  k>=197.00    126422    126790.0164   (1457)  min slack since last line 20.280633
+  k>=198.00    127726    128095.7522   (1463)  min slack since last line 25.016434
+  k>=199.00    129038    129401.4880   (1471)  min slack since last line 28.186184
+  k>=200.00    130340    130707.2238   (1479)  min slack since last line 32.921984
+  k>=201.00    131644    132012.9596   (1487)  min slack since last line 33.223834
+  k>=202.00    132945    133318.6954   (1493)  min slack since last line 22.393584
+  k>=203.00    134248    134624.4312   (1501)  min slack since last line 39.129385
+  k>=204.00    135569    135930.1670   (1507)  min slack since last line 18.865185
+  k>=205.00    136874    137235.9028   (1515)  min slack since last line 35.468885
+  k>=206.00    138158    138541.6386   (1523)  min slack since last line 18.336785
+  k>=207.00    139789    140173.8084   (1531)  min slack since last line 41.072585
+  k>=208.00    141108    141479.5442   (1539)  min slack since last line 42.242335
+  k>=209.00    142419    142785.2800   (1545)  min slack since last line 35.544186
+CERTIFIED: N(k^2) <= W(k) for all 160.000000 <= k <= 210.000000  (q in [6400.000000, 11025.000000], 278 N_up evaluations)
+  last N_up = 143588;  min slack W(q_a) - N_up(q_b) over steps with N_up > 0: 0.168330 at k=176.184394

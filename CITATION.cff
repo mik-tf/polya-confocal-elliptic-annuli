@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Dirichlet Pólya's Conjecture for Continuous Families of Confocal Elliptic Annuli"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: "Independent researcher"
+date-released: "2026-12-18"
+version: "1.0"
+license: CC-BY-4.0
+keywords:
+  - "Pólya's conjecture"
+  - "Dirichlet Laplacian"
+  - "confocal elliptic annuli"
+  - "Mathieu functions"
+  - "computer-assisted proof"
+  - "Lean 4"

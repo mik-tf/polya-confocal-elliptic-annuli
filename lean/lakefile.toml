@@ -1,0 +1,6 @@
+name = "polya_confocal"
+version = "0.1.0"
+defaultTargets = ["PolyaConfocal"]
+
+[[lean_lib]]
+name = "PolyaConfocal"

@@ -1,0 +1,71 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+COMPARATOR_START 2026-12-18T04:26:50Z
+Resolving dependencies
+Building Challenge
+⚠ [4/16] Replayed Challenge.Geometry
+warning: Challenge/Geometry.lean:68:8: declaration uses `sorry`
+warning: Challenge/Geometry.lean:82:8: declaration uses `sorry`
+warning: Challenge/Geometry.lean:93:8: declaration uses `sorry`
+⚠ [6/16] Replayed Challenge.Spectral
+warning: Challenge/Spectral.lean:52:8: declaration uses `sorry`
+warning: Challenge/Spectral.lean:61:8: declaration uses `sorry`
+⚠ [8/16] Replayed Challenge.Stitch
+warning: Challenge/Stitch.lean:37:8: declaration uses `sorry`
+warning: Challenge/Stitch.lean:46:8: declaration uses `sorry`
+warning: Challenge/Stitch.lean:98:8: declaration uses `sorry`
+warning: Challenge/Stitch.lean:114:8: declaration uses `sorry`
+⚠ [10/16] Replayed Challenge.MasterAssembly
+warning: Challenge/MasterAssembly.lean:59:8: declaration uses `sorry`
+warning: Challenge/MasterAssembly.lean:82:8: declaration uses `sorry`
+warning: Challenge/MasterAssembly.lean:88:8: declaration uses `sorry`
+⚠ [12/16] Replayed Challenge.Witness
+warning: Challenge/Witness.lean:76:8: declaration uses `sorry`
+warning: Challenge/Witness.lean:78:8: declaration uses `sorry`
+Build completed successfully (16 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PolyaConfocal.area_mono, PolyaConfocal.weyl_mono, PolyaConfocal.nu_integral_identity, PolyaConfocal.mathieu_count_mono, PolyaConfocal.box_lemma, PolyaConfocal.fixed_mu1_master, PolyaConfocal.box2d_master, PolyaConfocal.thin_two_regime, PolyaConfocal.Stitch.hPieces_cover, PolyaConfocal.Stitch.tailBoxes075_cover, PolyaConfocal.Stitch.box2d_segs_cover, PolyaConfocal.Stitch.box2d_tail_margin, PolyaConfocal.witness_fixed_mu1_Q, PolyaConfocal.witness_box2d_Q, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+ℹ [14/18] Replayed PolyaConfocal
+info: PolyaConfocal.lean:13:0: 'PolyaConfocal.area_mono' does not depend on any axioms
+info: PolyaConfocal.lean:14:0: 'PolyaConfocal.weyl_mono' does not depend on any axioms
+info: PolyaConfocal.lean:15:0: 'PolyaConfocal.nu_integral_identity' does not depend on any axioms
+info: PolyaConfocal.lean:16:0: 'PolyaConfocal.mathieu_count_mono' does not depend on any axioms
+info: PolyaConfocal.lean:17:0: 'PolyaConfocal.box_lemma' does not depend on any axioms
+info: PolyaConfocal.lean:18:0: 'PolyaConfocal.fixed_mu1_master' does not depend on any axioms
+info: PolyaConfocal.lean:19:0: 'PolyaConfocal.box2d_master' does not depend on any axioms
+info: PolyaConfocal.lean:20:0: 'PolyaConfocal.thin_two_regime' does not depend on any axioms
+info: PolyaConfocal.lean:21:0: 'PolyaConfocal.Stitch.hPieces_cover' does not depend on any axioms
+info: PolyaConfocal.lean:22:0: 'PolyaConfocal.Stitch.tailBoxes075_cover' does not depend on any axioms
+info: PolyaConfocal.lean:23:0: 'PolyaConfocal.Stitch.box2d_segs_cover' does not depend on any axioms
+info: PolyaConfocal.lean:24:0: 'PolyaConfocal.Stitch.box2d_tail_margin' does not depend on any axioms
+info: PolyaConfocal.lean:25:0: 'PolyaConfocal.witness_fixed_mu1_Q' depends on axioms: [propext, Quot.sound]
+info: PolyaConfocal.lean:26:0: 'PolyaConfocal.witness_box2d_Q' depends on axioms: [propext, Quot.sound]
+Build completed successfully (18 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, PolyaConfocal.area_mono, PolyaConfocal.weyl_mono, PolyaConfocal.nu_integral_identity, PolyaConfocal.mathieu_count_mono, PolyaConfocal.box_lemma, PolyaConfocal.fixed_mu1_master, PolyaConfocal.box2d_master, PolyaConfocal.thin_two_regime, PolyaConfocal.Stitch.hPieces_cover, PolyaConfocal.Stitch.tailBoxes075_cover, PolyaConfocal.Stitch.box2d_segs_cover, PolyaConfocal.Stitch.box2d_tail_margin, PolyaConfocal.witness_fixed_mu1_Q, PolyaConfocal.witness_box2d_Q, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+	Command being timed: "timeout 1800 nice -n 19 lake comparator --config comparator.json"
+	User time (seconds): 0.83
+	System time (seconds): 0.12
+	Percent of CPU this job got: 19%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 122912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 11
+	Minor (reclaiming a frame) page faults: 9167
+	Voluntary context switches: 2606
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 728
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+COMPARATOR_RC=0
+COMPARATOR_END 2026-12-18T04:26:55Z

@@ -1,0 +1,31 @@
+{
+  "title": "Dirichlet Pólya's Conjecture for Continuous Families of Confocal Elliptic Annuli",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/polya-confocal-elliptic-annuli",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "A computer-assisted proof of Pólya's inequality N(k) <= |Omega| k^2/(4 pi) for the Dirichlet Laplacian on confocal elliptic annuli, for every frequency, along the whole family with inner ellipse mu_1 = 1/2 and thickness h in (0, 1], including the thin limit, and on a two-dimensional box of shapes around (mu_1, mu_2) = (0.5, 1.5). The Laplacian separates into Mathieu equations and domain monotonicity reduces a box of shapes to two corners. A thin-ring theorem from a row-by-row WKB count and a Langer turning-point bound, a large-frequency tail with explicit thresholds, and a finite window certifier cover all frequencies; the C99 certificates give byte-identical outputs at -O0 and -O2 with no fused multiply-add. A standalone Lean 4 assembly of 100 theorems, with no Mathlib, no sorry and no native_decide, checks the case split and the covering arithmetic.",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Pólya's conjecture",
+    "Dirichlet Laplacian",
+    "confocal elliptic annuli",
+    "Mathieu functions",
+    "computer-assisted proof",
+    "Lean 4"
+  ],
+  "language": "eng"
+}
