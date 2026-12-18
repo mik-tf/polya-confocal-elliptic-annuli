@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; drum eigenvalues; confocal elliptic annuli; Mathieu functions; Weyl area law; computer-assisted proof; Lean 4.
 
-*Version 1.0, 2026-12-18. A DOI will be assigned on archival release. This text is licensed under CC BY 4.0.*
+*Version 1.0.2, 2026-12-18. DOI: 10.5281/zenodo.25392296. This text is licensed under CC BY 4.0.*
 
 # A drum and its notes {#sec.drum}
 

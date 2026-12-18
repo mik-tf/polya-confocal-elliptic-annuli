@@ -24,7 +24,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Pólya's conjecture; Dirichlet Laplacian; confocal elliptic annuli; Mathieu functions; computer-assisted proof; Lean 4.
 
-*Version 1.0.1, 2026-12-18. A DOI will be assigned on archival release. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.2, 2026-12-18. DOI: 10.5281/zenodo.25392296. This work is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -433,3 +433,13 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 [TW26] Q. Tang, Z. Wang, "Strict Dirichlet Pólya Inequality for Simply Connected Planar Domains", arXiv:2610.13139 (2026).
 
 [Wey12] H. Weyl, "Das asymptotische Verteilungsgesetz der Eigenwerte linearer partieller Differentialgleichungen", Math. Ann. 71 (1912), 441-479.
+
+\newpage
+
+# Version history {#sec.history .unnumbered}
+
+**Version 1.0.2 (18 December 2026).** Added the repository URL to the citation file, updated the title-page colophon and companion introduction to show the Zenodo concept DOI, and rebuilt both PDFs. No theorem, constant or threshold changed.
+
+**Version 1.0.1 (18 December 2026).** Stamped the Zenodo concept DOI in the code section, citation file and README.
+
+**Version 1.0 (18 December 2026).** First public release.

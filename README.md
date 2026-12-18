@@ -2,7 +2,7 @@
 
 A computer-assisted proof of Pólya's inequality for the Dirichlet Laplacian on confocal elliptic annuli, for every frequency, along the whole family with inner ellipse $\mu_1 = 1/2$ and thickness $h \in (0, 1]$, including the thin limit, and on a two-dimensional box of shapes around $(\mu_1, \mu_2) = (0.5, 1.5)$. The Laplacian separates into Mathieu equations; a thin-ring theorem, a large-frequency tail and a finite window certifier cover all frequencies, and a standalone Lean 4 assembly checks the case split and the covering arithmetic.
 
-Version 1.0.1, 2026-12-18. A DOI will be assigned on archival release.
+Version 1.0.2, 2026-12-18. DOI: 10.5281/zenodo.25392296.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25392296.svg)](https://doi.org/10.5281/zenodo.25392296)
 
