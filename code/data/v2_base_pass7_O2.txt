@@ -1,0 +1,5 @@
+pass7_radial_lemma_b_cert (zero-libm): Airy soft-wall constants
+P1 grid [0,10] h=1/4096 cells=40960 KSER=70 wronskian_fail=0 branch_fail=0 max_inc=7.724e-04
+P1 D(X0)=[-0.003291978079,-0.003288565871] e0<=7.982921e-03 w<=1.337640e-02 supD_grid=-0.002516530138 infD_grid=-0.261801930931
+P1 K_up<=0.018070759 K_lo>=-0.261801931  tau_TP=1/4+K_up/pi<=0.255752102  tau_V=(K_up-K_lo)/pi<=0.089086244
+nfail = 0

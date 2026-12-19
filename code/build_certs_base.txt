@@ -1,0 +1,18 @@
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+build pass3_thin_ring_cert -O0 libm=0 FMA=0
+build pass3_thin_ring_cert -O2 libm=0 FMA=0
+build pass5_all_q_lemma_b_cert -O0 libm=0 FMA=0
+build pass5_all_q_lemma_b_cert -O2 libm=0 FMA=0
+build pass6_mathieu_large_q_olver_cert -O0 libm=0 FMA=0
+build pass6_mathieu_large_q_olver_cert -O2 libm=0 FMA=0
+build pass7_radial_lemma_b_cert -O0 libm=0 FMA=0
+build pass7_radial_lemma_b_cert -O2 libm=0 FMA=0
+run pass3_thin_ring_cert_ -O0 == -O2 stdout sha256 identical f8c2029da0a72b850c79e48a0aa2093ee32b36e50c464dbb7899028bda9d2849 (895 bytes)
+archived pass3_thin_ring_cert_ stdout == data/v2_base_pass3_O2.txt
+run pass5_all_q_lemma_b_cert_16_1_05_0_0009765625_0 -O0 == -O2 stdout sha256 identical e023eb2d15f9c6642ed9171f2f3e205397a3f159a49412b06676c2814fc11222 (321 bytes)
+archived pass5_all_q_lemma_b_cert_16_1_05_0_0009765625_0 stdout == data/v2_base_pass5_0_16_O2.txt
+run pass6_mathieu_large_q_olver_cert_ -O0 == -O2 stdout sha256 identical 12934add6286b9e01a7f148dacbef07039634b3597c74013e3c29022813c5ec7 (2592 bytes)
+archived pass6_mathieu_large_q_olver_cert_ stdout == data/v2_base_pass6_O2.txt
+run pass7_radial_lemma_b_cert_ -O0 == -O2 stdout sha256 identical 83c5800a2fbb79f6f661a4ef84f8ad78d376a8b773932ec0bbd88b308b1947e1 (403 bytes)
+archived pass7_radial_lemma_b_cert_ stdout == data/v2_base_pass7_O2.txt
+BUILD_CERTS (--base): ALL PASS

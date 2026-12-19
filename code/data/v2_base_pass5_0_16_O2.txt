@@ -1,0 +1,4 @@
+pass5_all_q_lemma_b_cert (zero-libm)  window q in [0, 16.0000]  Etarget=1.0500  dmin=9.766e-04  NR=8192
+sharpness q=0: max_j (j+1) - F(a_j,0) <= 1.000000000156 (j=2)
+cells=978  smallest half-width=7.812e-03  (last tail m_t=40, U=1.047784)
+CERTIFIED E_row on [0, 16]: sup_{0<=q<=16} sup_b (M(b,q) - F(b,q)) <= 1.049995408

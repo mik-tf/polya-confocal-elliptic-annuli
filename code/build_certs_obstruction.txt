@@ -1,14 +1,14 @@
-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
-build pass10_wpp_obstruction_cert -O0 fma_count=0
-build pass10_wpp_obstruction_cert -O2 fma_count=0
-build pass11_averaged_wpp_rtail_cert -O0 fma_count=0
-build pass11_averaged_wpp_rtail_cert -O2 fma_count=0
-build pass12_sharp_radial_turning_rtail_cert -O0 fma_count=0
-build pass12_sharp_radial_turning_rtail_cert -O2 fma_count=0
-run pass10_wpp_obstruction_cert_ O0==O2 stdout sha256 identical 8d20f66999745828ca2826ffc1e287303e2d2a28293ed72979c96fd74e7afef6 (1480 bytes)
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+build pass10_wpp_obstruction_cert -O0 libm=0 FMA=0
+build pass10_wpp_obstruction_cert -O2 libm=0 FMA=0
+build pass11_averaged_wpp_rtail_cert -O0 libm=0 FMA=0
+build pass11_averaged_wpp_rtail_cert -O2 libm=0 FMA=0
+build pass12_sharp_radial_turning_rtail_cert -O0 libm=0 FMA=0
+build pass12_sharp_radial_turning_rtail_cert -O2 libm=0 FMA=0
+run pass10_wpp_obstruction_cert_ -O0 == -O2 stdout sha256 identical 1b8bed77c7644dd0acb889068a974655b3affb4a33e775f67a402c0330e97924 (1341 bytes)
 archived pass10_wpp_obstruction_cert_ stdout == data/pass10_wpp_obstruction_cert_O2.txt
-run pass11_averaged_wpp_rtail_cert_ O0==O2 stdout sha256 identical c5b36cb9095a59057f0f312e114ff7082ca1861febc84337a8e84f7e1bfad4b1 (2415 bytes)
+run pass11_averaged_wpp_rtail_cert_ -O0 == -O2 stdout sha256 identical 43270b0434779c180f605a9af58966c835be4040e61142185007b150b7c74a7a (2427 bytes)
 archived pass11_averaged_wpp_rtail_cert_ stdout == data/pass11_averaged_wpp_rtail_cert_O2.txt
-run pass12_sharp_radial_turning_rtail_cert_ O0==O2 stdout sha256 identical d482d306fc08bfc0f684e0fda8ef1f5bd5c47086defa330508587e7ca182551f (2986 bytes)
+run pass12_sharp_radial_turning_rtail_cert_ -O0 == -O2 stdout sha256 identical 711cc8aa66421504f0d8f5cd5f5ccd65f2219bf002efa33e01fcde6d163da069 (1468 bytes)
 archived pass12_sharp_radial_turning_rtail_cert_ stdout == data/pass12_sharp_radial_turning_rtail_cert_O2.txt
 BUILD_CERTS (--obstruction): ALL PASS

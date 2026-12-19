@@ -5,15 +5,15 @@
   by the kernel with `decide` on natural numbers (no native code).
 
   Thickness h is recorded in units of 1e-9. The five pieces are
-    (0, 0.030499999]      Pass 18 thin limit
-    [0.03025, 0.25]       Pass 17 march
-    [0.25, 0.625]         Pass 18 march with 0.025 tail boxes
-    [0.625, 0.75]         Pass 19 march
-    [0.75, 1.0]           Pass 19 march with 0.00625 tail boxes
+    (0, 0.0305]           Pass 18 zero-libm thin limit
+    [0.03025, 0.25]       Pass 17 zero-libm march
+    [0.25, 0.625]         Pass 18 zero-libm march with 0.025 tail boxes
+    [0.625, 0.75]         Pass 19 zero-libm march
+    [0.75, 1.0]           Pass 19 zero-libm march with 0.00625 tail boxes
   and we check that they chain from 0 to 1.0 with no gap.
 
   These are statements about the recorded ledger (the numbers the C
-  certifiers printed). They do not re-run the floating point computation.
+  zero-libm certifiers printed). They do not re-run the interval arithmetic.
 -/
 import PolyaConfocal.OrderedField
 
@@ -30,13 +30,13 @@ def chainReach : Nat → List (Nat × Nat) → Nat
 
 /-- The five h pieces, units of 1e-9. -/
 def hPieces : List (Nat × Nat) :=
-  [(0, 30499999), (30250000, 250000000), (250000000, 625000000),
+  [(0, 30500000), (30250000, 250000000), (250000000, 625000000),
    (625000000, 750000000), (750000000, 1000000000)]
 
 theorem hPieces_cover : chainReach 0 hPieces = 1000000000 := by decide
 
-/-- The thin limit piece and the Pass 17 march overlap on [0.03025, 0.0304999]. -/
-theorem thin_march_overlap : 30250000 < 30499999 := by decide
+/-- The thin limit piece and the Pass 17 march overlap on [0.03025, 0.0305]. -/
+theorem thin_march_overlap : 30250000 < 30500000 := by decide
 
 /-- Pass 19 tail boxes on [0.75, 1.0]: 40 boxes of width 0.00625. -/
 def tailBoxes075 : List (Nat × Nat) :=
@@ -73,9 +73,9 @@ theorem tailBoxes025_cover : chainReach 250000000 tailBoxes025 = 625000000 := by
     Pass 19: 153 of 153 and 208 of 208 runs identical at -O0 and -O2). -/
 theorem pass19_piece_count : 79 + 124 = 203 ∧ 79 + 74 = 153 ∧ 124 + 84 = 208 := by decide
 
-/-- Reported minimal margins in units of 1e-6 are positive: finite slack
-    0.000106 at k = 64.491476 and tail margin 0.002807 at K* = 172. -/
-theorem pass19_margins_pos : 0 < 106 ∧ 0 < 2807 := by decide
+/-- Reported minimal margins in units of 1e-6 are positive: global finite
+    slack 0.000038 at k = 82.917694 and tail margin 0.002794 at K* = 172. -/
+theorem pass19_margins_pos : 0 < 38 ∧ 0 < 2794 := by decide
 
 /-! ### Theorem 2 box, units of 1e-6 -/
 
@@ -100,7 +100,7 @@ theorem box2d_segs_cover : chainReach 0 box2dSegs = 276 := by decide
 theorem box2d_window_meets_tail : 275 ≤ chainReach 0 box2dSegs := by decide
 
 /-- Minimal slacks per segment, units of 1e-6, are all positive. -/
-def box2dSlacks : List Nat := [384161, 46074, 83018873, 145705552, 187797892, 217262196]
+def box2dSlacks : List Nat := [539365, 518780, 92295586, 144163530, 185364364, 218836078]
 
 theorem box2d_slacks_pos : box2dSlacks.all (fun s => 0 < s) = true := by decide
 

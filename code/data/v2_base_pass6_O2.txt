@@ -1,4 +1,4 @@
-Pass 6 large-q Lemma B certifier: NS=256 beta slabs, Y cell ratio 1.001000, Y tails at 0.0009765625 and 65536
+Pass 6 large-q Lemma B certifier (zero-libm): NS=256 beta slabs, Y cell ratio 1.001000, Y tails at 0.0009765625 and 65536
 [A] alpha in (-2,0]  (Airy, analytic): H <= 0.686589048   E <= 2.874192327
   slab beta in [0.000000,0.007812]: Weber tail H <= 1.010662846, Airy tail H <= 0.577836153, slab max H <= 1.010662846
   slab beta in [0.007812,0.015625]: Weber tail H <= 1.010673840, Airy tail H <= 0.577836972, slab max H <= 1.010673840
@@ -19,21 +19,10 @@ Coverage of alpha = b/q (q >= 160), zero gaps:
   [7/4, 2)           regime B slabs beta in (0, 1/4]        E <= 3.287270635
   [2, inf)           regime R kappa = 2                     E <= 2.286207596
   [9/4, inf)         regime R far (Z empty)                 E <= 1.154973783
-Regime maxima: librating alpha in (-2, 7/4] E <= 3.292826966; separatrix |alpha-2| <= 1/4 E <= 3.287270635; rotating alpha >= 9/4 E <= 1.154973783
-
-ADVISORY checks (quadrature vs closed form / majorants):
-  i(0.01): quad 3.328351097e-04  closed 3.328351104e-04  certified upper 3.328351104e-04
-  i(0.5): quad 1.102907896e-01  closed 1.102907899e-01  certified upper 1.102907899e-01
-  i(3): quad 1.316957893e+00  closed 1.316957897e+00  certified upper 1.316957897e+00
-  i(40): quad 3.039158176e+01  closed 3.039158194e+01  certified upper 3.039158194e+01
-  case A beta=3 lambda=0.4: Jhat quad 2.554684901e-02 <= majorant 3.142696805e-02
-  case B beta=0.1 lambda=0.3: Jhat quad 3.368756960e-02 <= majorant 3.470488781e-02
-  rotating eps=0.05 lambda=0.2: Jhat quad 2.693377995e-02 <= majorant 5.129891760e-02
 
 failures (lambda >= gamma in some cell or tail): 0
 CERTIFIED E_row for q >= 160: sup_{q>=160} sup_b (M(b,q) - F(b,q)) <= 3.292826966
 CERTIFIED E_row for all q (Pass 5 window q <= 160 gives <= 1.049995410): sup_{q>=0} sup_b (M - F) <= 3.292826966
-delta_0(mu2) = c_row(mu2)/E_row for all q (c_row lower ends from Pass 5 section 1.4):
   mu2=0.01   c_row >= 1.524443754   CERTIFIED delta_0 (all q, all k) >= 0.462958961
   mu2=0.10   c_row >= 1.548263696   CERTIFIED delta_0 (all q, all k) >= 0.470192850
   mu2=0.50   c_row >= 1.809840843   CERTIFIED delta_0 (all q, all k) >= 0.549631323

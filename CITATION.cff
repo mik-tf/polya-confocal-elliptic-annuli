@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Dirichlet Pólya's Conjecture for Continuous Families of Confocal Elliptic Annuli"
+title: "Dirichlet Pólya's Conjecture on a Fixed-Inner-Ellipse Slice and an Open Box of Confocal Elliptic Annuli"
+abstract: "We prove Pólya's conjecture N(k) <= |Omega| k^2 / (4 pi) for the Dirichlet Laplacian on confocal elliptic annuli Omega(mu_1, mu_2) = {mu_1 < mu < mu_2} for every frequency k >= 0 along the one-parameter slice mu_1 = 1/2, h = mu_2 - mu_1 in (0, 1] (including h -> 0+) and on the open two-dimensional box [0.49995, 0.50005] x [1.49999, 1.50001] around (0.5, 1.5), using zero-libm hardware directed-rounding C99 interval certificates and a standalone Lean 4 assembly. Version 2.0 corrects three statements of version 1.0.2 and upgrades all numerical certificates to zero-libm hardware directed-rounding interval arithmetic; see the Version history."
 type: article
 authors:
   - family-names: Perreault
     given-names: Michaël
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
-date-released: "2026-12-18"
-version: "1.0.2"
+date-released: "2026-12-19"
+version: "2.0"
 doi: "10.5281/zenodo.25392296"
 repository-code: "https://github.com/mik-tf/polya-confocal-elliptic-annuli"
 license: CC-BY-4.0
@@ -17,5 +18,6 @@ keywords:
   - "Dirichlet Laplacian"
   - "confocal elliptic annuli"
   - "Mathieu functions"
+  - "interval arithmetic"
   - "computer-assisted proof"
   - "Lean 4"

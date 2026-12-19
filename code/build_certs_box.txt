@@ -1,10 +1,24 @@
-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
-build pass14_box_langer_tail_cert -O0 fma_count=0
-build pass14_box_langer_tail_cert -O2 fma_count=0
-build pass15_box_finite_window_cert -O0 fma_count=0
-build pass15_box_finite_window_cert -O2 fma_count=0
-run pass15_box_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 O0==O2 stdout sha256 identical 301f3e36022b4c7fb6b6c714deefcc1d063a5a59f69641c3ad0c55859fa734be (6072 bytes)
-archived pass15_box_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k0_64_O2.txt
-run pass14_box_langer_tail_cert_0_49995_0_50005_0_99994_1_00006 O0==O2 stdout sha256 identical 3512fe6982f321230f13520808ad1277307ad697854f2ede14eee54f11caac79 (2533 bytes)
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+build pass14_box_langer_tail_cert -O0 libm=0 FMA=0
+build pass14_box_langer_tail_cert -O2 libm=0 FMA=0
+build pass15_box_finite_window_cert -O0 libm=0 FMA=0
+build pass15_box_finite_window_cert -O2 libm=0 FMA=0
+build pass16_finite_window_cert -O0 libm=0 FMA=0
+build pass16_finite_window_cert -O2 libm=0 FMA=0
+run pass14_box_langer_tail_cert_0_49995_0_50005_0_99994_1_00006 -O0 == -O2 stdout sha256 identical e9ff7522e40e9b08af39e978dcc61135661b13307115fd5fbcfc7cd822632670 (2545 bytes)
 archived pass14_box_langer_tail_cert_0_49995_0_50005_0_99994_1_00006 stdout == data/pass15_box_tail_O2.txt
+run pass15_box_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical 2a02d2df214b2d0b03ba24684b26891ce3d05c5395f1d3275bb48296bddb8416 (6165 bytes)
+archived pass15_box_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 stdout == data/v2_box2d_pass15_k0_64_O2.txt
+run pass16_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical 671d469183079f85259cdb2b3c6a3a17cb7b00b51fa2d764374b321b075de2d2 (6224 bytes)
+archived pass16_finite_window_cert_0_49995_1_50001_64_1024_0_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k0_64_O2.txt
+run pass16_finite_window_cert_0_49995_1_50001_150_1024_64_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical 5310c1bea62339205546cd2aa7cc7e662510d3ed845fb46df065392723810b3e (7808 bytes)
+archived pass16_finite_window_cert_0_49995_1_50001_150_1024_64_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k64_150_O2.txt
+run pass16_finite_window_cert_0_49995_1_50001_200_1024_150_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical d6c51ed5237b2ea2285e03435248bee81a7002417f9dbf311950d348ba494683 (4914 bytes)
+archived pass16_finite_window_cert_0_49995_1_50001_200_1024_150_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k150_200_O2.txt
+run pass16_finite_window_cert_0_49995_1_50001_240_1024_200_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical 101866f45946e7b4718a3d394190d2a5d32ad371410ed8b5f844e24cbc856d08 (4112 bytes)
+archived pass16_finite_window_cert_0_49995_1_50001_240_1024_200_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k200_240_O2.txt
+run pass16_finite_window_cert_0_49995_1_50001_274_1024_240_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical 10baae19af32e5ae27121c8afb9d4e65cb5382f0bd8beb04196c60ab4716b290 (3630 bytes)
+archived pass16_finite_window_cert_0_49995_1_50001_274_1024_240_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k240_274_O2.txt
+run pass16_finite_window_cert_0_49995_1_50001_276_1024_274_25_1e_8_0_50005_1_49999 -O0 == -O2 stdout sha256 identical ab0dbe6b4e7e59e1384d2790d7d378b3224da86c69c9554d5126f493a86998dc (940 bytes)
+archived pass16_finite_window_cert_0_49995_1_50001_276_1024_274_25_1e_8_0_50005_1_49999 stdout == data/pass15_box_k274_276_O2.txt
 BUILD_CERTS (--box): ALL PASS

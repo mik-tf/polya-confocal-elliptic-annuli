@@ -1,4 +1,4 @@
-pass11_averaged_wpp_rtail_cert: NQ=16384 NP=20000 NA=4000 tau_TP=0.255761394 tau*(h=1)=30.675772354
+pass11_averaged_wpp_rtail_cert (zero-libm): NQ=16384 NP=20000 NA=4000 tau_TP=0.255761394 tau*(h=1)=30.675772354
 == annulus (mu1, mu2) = (0.5, 1.5) ==
 Q1 P(-2) in [0.511891167, 0.511910661]  Delta/pi in [0.511900913, 0.511900914]
 Q1 P(0) in [0.456411738, 0.456433468]
