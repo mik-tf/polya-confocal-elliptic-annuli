@@ -1,6 +1,6 @@
 gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
 build pass18_thin_limit_fixed_mu1_cert -O0 libm=0 FMA=0
 build pass18_thin_limit_fixed_mu1_cert -O2 libm=0 FMA=0
-run pass18_thin_limit_fixed_mu1_cert_0_5_0_6 -O0 == -O2 stdout sha256 identical 0db324d760765b28177f3fcbf6c29b3cdf28bed006fd2dd02555e606a79f909b (3176 bytes)
+run pass18_thin_limit_fixed_mu1_cert_0_5_0_6 -O0 == -O2 stdout sha256 identical 018e2b6b406628aba6db1b896d2498280c1c63a92177278ae4e755fb944eb98e (3176 bytes)
 archived pass18_thin_limit_fixed_mu1_cert_0_5_0_6 stdout == data/pass18_goal1_mu1_050_060_O0.txt
 BUILD_CERTS (--thin): ALL PASS

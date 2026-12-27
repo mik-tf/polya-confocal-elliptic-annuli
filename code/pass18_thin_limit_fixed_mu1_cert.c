@@ -112,18 +112,19 @@ static double chord_hi(const ring *r, double qh)
   return add(pt(TAU_TP), divp(t, pt(4.0))).hi;
 }
 
-static double tauL_hi(const ring *r, double ql, double qh, double l, int iz, int tail)
+static double tauL_hi(const ring *r, double ql, double qh, double l, int iz, int tail,
+                      iv S1q, iv cS1, iv cS2_2, iv cS2h_2, iv S1qh)
 {
-  iv Z = pt(ZF[iz]), sZ = isqrt(Z), S1q = mul(pt(r->S1), pt(ql)), S2l = mul(pt(r->S2), pt(ql));
-  iv cS2 = icbrt(S2l), cS1 = icbrt(S1q), Q = pt(qh), CC = pt(r->C), x, m1, Rt, D, kp, CW, E, sU, den, tot;
-  double lf, d0, U, H = r->H;
+  iv Z = pt(ZF[iz]), sZ = isqrt(Z), Q = pt(qh), CC = pt(r->C), x, m1, Rt, D, kp, CW, E, sU, den, tot;
+  double lf, lf_lo, d0, U, H = r->H;
   int kzero, ezero;
-  lf = divp(mul(Z, mul(cS2, cS2)), S1q).hi;
+  lf = divp(mul(Z, cS2_2), S1q).hi;
+  lf_lo = divp(mul(Z, cS2h_2), S1qh).lo;
   d0 = lf < H ? lf : H;
   U = iv_add_ru(l, lf);
   if (tail && !(U < H)) return 1e300;
   if (U > H) U = H;
-  kzero = (!tail && lf >= H);
+  kzero = (!tail && lf_lo >= H);
   ezero = (!tail && l >= H);
   x = divp(mul(mul(pt(2.0), CC), pt(U)), pt(r->sh1));
   m1.lo = x.lo < 1.0 ? x.lo : 1.0; m1.hi = x.hi < 1.0 ? x.hi : 1.0;
@@ -153,9 +154,13 @@ static double tauL_hi(const ring *r, double ql, double qh, double l, int iz, int
 static double best_cell(const ring *r, double ql, double qh, int tail, double best)
 {
   int iz, e; double l, v;
+  iv S1q = mul(pt(r->S1), pt(ql)), S2l = mul(pt(r->S2), pt(ql));
+  iv S1qh = mul(pt(r->S1), pt(qh)), S2h = mul(pt(r->S2), pt(qh));
+  iv cS1 = icbrt(S1q), cS2 = icbrt(S2l), cS2h = icbrt(S2h);
+  iv cS2_2 = mul(cS2, cS2), cS2h_2 = mul(cS2h, cS2h);
   for (iz = 0; iz < NZ; iz++)
     for (e = 0, l = r->H; e < NL; e++, l = iv_div_rd(l, 1.25)) {
-      v = tauL_hi(r, ql, qh, l, iz, tail);
+      v = tauL_hi(r, ql, qh, l, iz, tail, S1q, cS1, cS2_2, cS2h_2, S1qh);
       if (v < best) best = v;
     }
   return best;
@@ -226,6 +231,18 @@ static double J2_hi(double mu)
   for (j = 0; j < NQ; j++) sum = iv_add_ru(sum, iv_sqrt_ru(iv_sqrt_ru(iv_add_ru(s2, SU2[j]))));
   return iv_mul_ru(sum, WHI);
 }
+static double L_hi(double mu)
+{
+  double s = mu <= 0.0 ? 0.0 : isinh(pt(mu)).lo, s2, sum = 0.0; int j;
+  if (!(s > 0.0)) { nfail++; return 1e300; }
+  s2 = iv_mul_rd(s, s);
+  for (j = 0; j < NQ; j++) {
+    double den = iv_sqrt_rd(iv_add_rd(s2, SL2[j]));
+    if (!(den > 0.0)) { nfail++; return 1e300; }
+    sum = iv_add_ru(sum, iv_div_ru(1.0, den));
+  }
+  return iv_mul_ru(sum, WHI);
+}
 
 static iv EROW, TWOC0SQ, C0;
 
@@ -244,21 +261,24 @@ static double KW_lo(double mtop, iv crow, double h)
 }
 
 static double thr_hi(double tau, double ha, double hb, double mb, double I1lo,
-                     double I2hi, double J2hi, double *alo)
+                     double I2hi, double J2hi, double L1hi, double *alo)
 {
-  iv t = pt(tau), s2 = isinh(pt(iv_add_ru(mb, hb))), s1 = isinh(pt(mb)), al, be, ga, k0;
+  iv t = pt(tau), top = pt(iv_add_ru(mb, hb)), s2 = isinh(top), s1 = isinh(pt(mb));
+  iv sh2top = isinh(mul(pt(2.0), top)), al, be, ga, eta, k0;
   s1.hi = s1.lo; s2.lo = s2.hi;
   al = divp(sub(sub(mul(pt(0.5), pt(I1lo)), mul(t, pt(I2hi))), mul(EROW, sub(s2, s1))), PI);
-  be = divp(pt(J2hi), mul(pt(2.0), isqrt(mul(PI, pt(ha)))));
-  ga = mul(EROW, t);
+  be = divp(mul(isqrt(pt(2.0)), pt(J2hi)), mul(pt(3.0), isqrt(mul(mul(pt(3.0), PI), pt(ha)))));
+  ga = add(mul(EROW, t), mul(isqrt(divp(sh2top, pt(ha))), pt(L1hi)));
+  eta = divp(mul(PI, pt(L1hi)), mul(pt(2.0), mul(pt(ha), pt(ha))));
   *alo = al.lo;
   if (!(al.lo > 0.0)) return 1e300;
   al.hi = al.lo;
-  k0 = add(divp(mul(be, be), mul(al, al)), divp(mul(pt(2.0), ga), al));
+  k0 = add(add(divp(mul(be, be), mul(al, al)), divp(mul(pt(2.0), ga), al)),
+           isqrt(divp(mul(pt(2.0), eta), al)));
   return k0.hi;
 }
 
-static double MA, MB, DH, I1L;
+static double MA, MB, DH, I1L, L1H;
 
 static iv cell_consts(double ha, double hb, double *I2h, double *J2h)
 {
@@ -275,7 +295,7 @@ static int first_cell(double tau, double hmin, double *kw, double *thr)
   double a, I2h, J2h; iv crow = cell_consts(0.0, hmin, &I2h, &J2h);
   CR1 = crow.lo;
   *kw = KW_lo(iv_add_ru(MB, hmin), crow, hmin);
-  *thr = thr_hi(tau, hmin, hmin, MB, I1L, I2h, J2h, &a);
+  *thr = thr_hi(tau, hmin, hmin, MB, I1L, I2h, J2h, L1H, &a);
   if (*kw < 0.0) return 0;
   return *thr <= *kw;
 }
@@ -298,7 +318,7 @@ static double scan_del(double tau, double hstop)
     double hb = iv_mul_ru((double)m, DH), ha = iv_mul_rd((double)(m - 1), DH), thr, kw;
     if (ha < hmin) ha = hmin;
     crow = cell_consts(ha, hb, &I2h, &J2h);
-    thr = thr_hi(tau, ha, hb, MB, I1L, I2h, J2h, &a);
+    thr = thr_hi(tau, ha, hb, MB, I1L, I2h, J2h, L1H, &a);
     kw = KW_lo(iv_add_ru(MB, hb), crow, hb);
     LASTKW = kw; LASTTHR = thr;
     if (kw < 0.0 || !(thr <= kw)) break;
@@ -309,7 +329,7 @@ static double scan_del(double tau, double hstop)
 
 static void set_box(double ma, double mb)
 {
-  MA = ma; MB = mb; I1L = I_lo(ma);
+  MA = ma; MB = mb; I1L = I_lo(ma); L1H = L_hi(ma);
 }
 
 static double ladder(double ma, double mb, int verbose, double *tb)

@@ -368,7 +368,7 @@ label: PROVED
 
 **Chord bound.** Since $V''(\mu)=8q\cosh2\mu\in(0,8qC]$, $V$ is strictly convex on $[\mu_1,\mu_2]$, so its linear chord $L(\mu)\ge V(\mu)$ satisfies $0\le L(\mu)-V(\mu)\le 4qC(\mu-\mu_1)(\mu_2-\mu)$. Sturm comparison with the scale-free linear Airy equation $y''+(L(\mu)-b)y=0$ gives $Z(b,q)\le\psi_L(b,q)+\tau_{\rm TP}$, and subadditivity $\sqrt{L-b}-\sqrt{(V-b)_+}\le\sqrt{L-V}\le2\sqrt{qC}\sqrt{(\mu-\mu_1)(\mu_2-\mu)}$ integrates over $[\mu_1,\mu_2]$ to $\frac{1}{\pi}\cdot 2\sqrt{qC}\cdot\frac{\pi h^2}{8}=\frac14\sqrt{qC}\,h^2$.
 
-**Windowed Olver-Langer bound.** If $b\ge V(\mu_2)$ then $Z=0$; if $b\le V(\mu_1)$ there is no turning point and the allowed-zone constant is $|K_{\rm lo}|/\pi<0.0834<\frac14$. When a turning point $\mu^*\in(\mu_1,\mu_2)$ lies inside the ring, fix an Airy cutoff $Z_f\in\{1.5,2.0,2.5,3.0,4.0\}$ and a right window width $\ell\in(0,H]$, set $\ell_f=Z_f(S_2q)^{2/3}/(S_1q)$ and $U=\min(\ell+\ell_f,H)$, $d_0=\min(\ell_f,H)$, and form the window $[a,m]=[\max(\mu_1,\mu^*-\ell_f),\min(\mu^*+\ell,\mu_2)]$. In the forbidden zone $[\mu_1,a]$ Riccati comparison against the Airy barrier $-\mathrm{Ai}'/\mathrm{Ai}\le\sqrt{z}+\frac{1}{4z}$ (subject to the explicit side checks $R_t\le\sqrt{Z_f}$ and $D<\sqrt{Z_f}$, where $R_t=\frac{5}{16}Z_f^{-5/2}+\frac{2qC}{(S_1q)^{4/3}Z_f^{3/2}}$ and $D=\frac{\min(1,2CU/\sinh2\mu_1)}{4Z_f}+R_t$) bounds the start-angle defect by $\phi_s/\pi\le\frac{\mathrm{Ai}(Z_f)}{4\pi Z_f^{3/2}\mathrm{Bi}(Z_f)}$ (and $\phi_s=0$ when $\ell_f\ge H$). Across $[a,m]$ the Langer-Olver angle frame shear satisfies
+**Windowed Olver-Langer bound.** If $b\ge V(\mu_2)$ then $Z=0$; if $b\le V(\mu_1)$ there is no turning point and the allowed-zone constant is $|K_{\rm lo}|/\pi<0.0834<\frac14$. When a turning point $\mu^*\in(\mu_1,\mu_2)$ lies inside the ring, fix an Airy cutoff $Z_f\in\{1.5,2.0,2.5,3.0,4.0\}$ and a right window width $\ell\in(0,H]$, set $\ell_f=Z_f(S_2q)^{2/3}/(S_1q)$ and $U=\min(\ell+\ell_f,H)$, $d_0=\min(\ell_f,H)$, and form the window $[a,m]=[\max(\mu_1,\mu^*-\ell_f),\min(\mu^*+\ell,\mu_2)]$. In the forbidden zone $[\mu_1,a]$ Riccati comparison against the Airy barrier $-\mathrm{Ai}'/\mathrm{Ai}\le\sqrt{z}+\frac{1}{4z}$ (subject to the explicit side checks $R_t\le\sqrt{Z_f}$ and $D<\sqrt{Z_f}$, where $R_t=\frac{5}{16}Z_f^{-5/2}+\frac{2qC}{(S_1q)^{4/3}Z_f^{3/2}}$ and $D=\frac{\min(1,2CU/\sinh2\mu_1)}{4Z_f}+R_t$) bounds the start-angle defect by $\phi_s/\pi\le\frac{\mathrm{Ai}(Z_f)}{4\pi Z_f^{3/2}\mathrm{Bi}(Z_f)}$ (and $\phi_s=0$ on a $q$-cell $[q_l,q_h]$ only when the cell lower bound $\ell_{f,{\rm lo}}=\ell_f(q_h)\ge H$, which guarantees $\ell_f(q)\ge H$ throughout $[q_l,q_h]$). Across $[a,m]$ the Langer-Olver angle frame shear satisfies
 $$C_W\le\frac{16qC}{\pi\sqrt{S_1q}}\left(\frac{d_0U^{3/2}}{3}+\frac{U^{5/2}}{15}\right),$$
 and to the right of $m$ the Schwarzian error satisfies $E\le\frac{5S_2q}{24(S_1q\ell)^{3/2}}$ (and $E=0$ when $\ell\ge H$). Summing these contributions yields $Z(b,q)\le\psi(b,q)+\frac14+\frac{\phi_s}{\pi}+C_W+\frac{E}{\pi}$. For $q\ge Q_{\rm big}=10^{16}$, scaling $\ell\propto q^{-1/4}$ and $\ell_f\propto q^{-1/3}$ makes every term nonincreasing in $q$ once $\ell+\ell_f<H$, so a single cell at $Q_{\rm big}$ bounds $[Q_{\rm big},\infty)$, while ratio-$1.1$ cells cover $[10^{-3},Q_{\rm big}]$.
 
@@ -380,11 +380,14 @@ and to the right of $m$ the Schwarzian error satisfies $E\le\frac{5S_2q}{24(S_1q
 \begin{lemma}[high-frequency thin-ring bound, Theorem $W''$]\label{lem:thmW2}
 ```
 
-*Suppose $Z(b,q)\le\psi(b,q)+\tau$ holds for all $b\in\mathbb{R}$ and $q=k^2/4$. Put $J_2(\mu)=\int_0^{2\pi}(\sinh^2\mu+\sin^2\nu)^{1/4}\,d\nu$ and*
-$$\alpha=\frac{\frac12I(\mu_1)-\tau I(\mu_2)-E_{\rm row}(\sinh\mu_2-\sinh\mu_1)}{\pi},\qquad \beta=\frac{J_2(\mu_2)}{2\sqrt{\pi h}},\qquad \gamma=E_{\rm row}\tau.$$
+*Let $\mu_1>0$, $h=\mu_2-\mu_1>0$, and suppose $Z(b,q)\le\psi(b,q)+\tau$ holds for all $b\in\mathbb{R}$ and $q=k^2/4$ with $\tau\in[0,1)$. Put*
+$$J_2(\mu)=\int_0^{2\pi}(\sinh^2\mu+\sin^2\nu)^{1/4}\,d\nu,\qquad L(\mu)=\int_0^{2\pi}\frac{d\nu}{\sqrt{\sinh^2\mu+\sin^2\nu}},$$
+*and define*
+$$\alpha=\frac{\frac12I(\mu_1)-\tau I(\mu_2)-E_{\rm row}(\sinh\mu_2-\sinh\mu_1)}{\pi},\qquad \beta=\frac{\sqrt{2}\,J_2(\mu_2)}{3\sqrt{3\pi h}},$$
+$$\gamma=E_{\rm row}\tau+\sqrt{\frac{\sinh 2\mu_2}{h}}\,L(\mu_1),\qquad \eta=\frac{\pi L(\mu_1)}{2h^2}.$$
 *Then for every $k>0$,*
-$$\mathcal{W}(k)-N(k)\ge\alpha k-\beta\sqrt{k}-\gamma.$$
-*Whenever $\alpha>0$, the right-hand side is positive for every $k\ge k_0=\beta^2/\alpha^2+2\gamma/\alpha$.*
+$$\mathcal{W}(k)-N(k)\ge\alpha k-\beta\sqrt{k}-\gamma-\frac{\eta}{k}.$$
+*Whenever $\alpha>0$, the right-hand side is strictly positive for every $k\ge k_0:=\frac{\beta^2}{\alpha^2}+\frac{2\gamma}{\alpha}+\sqrt{\frac{2\eta}{\alpha}}$.*
 
 ```{=latex}
 \end{lemma}
@@ -399,13 +402,43 @@ label: PROVED
 \begin{proof}
 ```
 
-Write $N(k)=\sum_{n\ge1}M(\beta_n,q)$ where $\beta_n$ is the $n$-th radial threshold (the unique $b$ where $Z(b,q)$ jumps down from $n$ to $n-1$), and let $n_{\max}=Z(-2q,q)\le\psi(-2q,q)+\tau$. Applying Lemma \ref{lem:angB} on each row gives
+Write $N(k)=\sum_{n=1}^{n_{\max}}M(\beta_n,q)$, where $\beta_n$ is the $n$-th radial threshold (the unique $b$ where $Z(b,q)$ jumps down from $n$ to $n-1$) and $n_{\max}=Z(-2q,q)\le\psi(-2q,q)+\tau$. Applying Lemma \ref{lem:angB} on each row gives
 $$N(k)\le E_{\rm row}n_{\max}+\sum_{n=1}^{n_{\max}}F(\beta_n,q).$$
-Since $\psi(-2q,q)=\frac{k}{\pi}\int_{\mu_1}^{\mu_2}\cosh\mu\,d\mu=\frac{k}{\pi}(\sinh\mu_2-\sinh\mu_1)$, the error sum satisfies $E_{\rm row}n_{\max}\le\frac{k}{\pi}E_{\rm row}(\sinh\mu_2-\sinh\mu_1)+E_{\rm row}\tau$. For the phase sum, because $b\mapsto\psi(b,q)$ is strictly decreasing on $[-2q,2q\cosh2\mu_2]$ and $n\le\psi(\beta_n,q)+\tau$, we have $\beta_n\le\psi^{-1}((n-\tau)_+)$. Changing variables via $t=\psi(b,q)$ and applying Euler-Maclaurin on the decreasing concave-type profile $F(\psi^{-1}(t),q)$ (whose integral from $t=0$ to $t=\psi(-2q,q)$ equals the full 2D phase-space volume $\mathcal{W}(k)$ by Fubini's theorem, since $\int_{-2q}^{2q\cosh2\mu_2}F(b,q)(-\partial_b\psi(b,q))\,db=\frac{k^2}{4\pi}\int_{\mu_1}^{\mu_2}\int_0^{2\pi}(\sinh^2\mu+\sin^2\nu)\,d\nu\,d\mu=\mathcal{W}(k)$) yields:
-- a boundary gain $+\frac{1}{2\pi}I(\mu_1)k$ from the upper edge $b=2q\cosh2\mu_1$ minus a shift loss $\tau F(2q\cosh2\mu_2,q)=\frac{\tau}{\pi}I(\mu_2)k$ from the $\tau$ displacement;
-- a square-root turning-edge remainder bounded by $\beta\sqrt{k}=\frac{J_2(\mu_2)}{2\sqrt{\pi h}}\sqrt{k}$, arising from the behavior of $F(\psi^{-1}(t),q)$ near $t=0$ where $\psi(b,q)\sim\frac{h}{\pi}\sqrt{2q\cosh2\mu_2-b}$.
+Since $\psi(-2q,q)=\frac{k}{\pi}\int_{\mu_1}^{\mu_2}\cosh\mu\,d\mu=\frac{k}{\pi}(\sinh\mu_2-\sinh\mu_1)$, the error sum satisfies $E_{\rm row}n_{\max}\le\frac{k}{\pi}E_{\rm row}(\sinh\mu_2-\sinh\mu_1)+E_{\rm row}\tau$.
 
-Collecting the $k$, $\sqrt{k}$, and constant terms gives $\mathcal{W}(k)-N(k)\ge\alpha k-\beta\sqrt{k}-\gamma$. For $k\ge k_0=\beta^2/\alpha^2+2\gamma/\alpha$ with $\alpha>0$ and $\gamma>0$, set $u=\sqrt{k}\ge\sqrt{k_0}>\beta/\alpha$. Since $\bigl(\beta^2/\alpha^2+\gamma/\alpha\bigr)^2=\frac{\beta^2}{\alpha^2}\bigl(\beta^2/\alpha^2+2\gamma/\alpha\bigr)+\gamma^2/\alpha^2>\frac{\beta^2}{\alpha^2}k_0$, taking square roots gives $k_0-\gamma/\alpha>\frac{\beta}{\alpha}\sqrt{k_0}$, so $\alpha k_0-\beta\sqrt{k_0}-\gamma>0$. Because $\frac{d}{du}(\alpha u^2-\beta u-\gamma)=2\alpha u-\beta>0$ for all $u\ge\sqrt{k_0}$, the bound remains strictly positive for every $k\ge k_0$.
+For the phase sum, because $b\mapsto\psi(b,q)$ is strictly decreasing from $T:=\psi(-2q,q)$ to $0$ on $[-2q,V(\mu_2)]$ and $n\le\psi(\beta_n,q)+\tau$, we have $\beta_n\le b_n:=\psi^{-1}(n-\tau)$ for every $n\ge1$ with $n-\tau\le T$ (since $\tau\in[0,1)$, $n-\tau>0$ for all $n\ge1$). Interchanging summation and integration over $\nu\in[0,2\pi]$ gives
+$$\sum_{n=1}^{n_{\max}}F(\beta_n,q)\le\frac{1}{\pi}\int_0^{2\pi}S_\nu\,d\nu,\qquad S_\nu:=\sum_{n=1}^{n_\nu}f_\nu(n-\tau),$$
+where, setting $c_\nu:=2q\cos2\nu$ and $T_\nu:=\psi(c_\nu,q)\in(0,T]$, we define $f_\nu(t):=\sqrt{(\psi^{-1}(t)-c_\nu)_+}$ on $[0,T_\nu]$ and $n_\nu:=\lfloor T_\nu+\tau\rfloor$. By Fubini's theorem,
+$$\frac{1}{\pi}\int_0^{2\pi}\left(\int_0^{T_\nu}f_\nu(t)\,dt\right)d\nu=\int_{-2q}^{V(\mu_2)}F(b,q)\bigl(-\partial_b\psi(b,q)\bigr)\,db=\mathcal{W}(k).$$
+Fix $\nu\in[0,2\pi]$ and split $[0,T_\nu]$ at the turning-point threshold $t_1:=\psi(V(\mu_1),q)\in(0,T_\nu)$ (strictly less than $T_\nu$ because $V(\mu_1)=2q\cosh2\mu_1>2q\ge c_\nu$). Note that $f_\nu(0)=k\sqrt{\sinh^2\mu_2+\sin^2\nu}$ and $f_\nu(t_1)=k\sqrt{\sinh^2\mu_1+\sin^2\nu}$.
+
+*Strict concavity on $[t_1,T_\nu]$.* On $b\in(c_\nu,V(\mu_1)]$ we have $V(\mu)>b$ on the entire interval $[\mu_1,\mu_2]$, so $f_\nu'(t)=-1/D_\nu(b(t))$ where
+$$D_\nu(b):=2\sqrt{b-c_\nu}\,|\psi_b(b,q)|=\frac{1}{\pi}\int_{\mu_1}^{\mu_2}\sqrt{\frac{b-c_\nu}{V(\mu)-b}}\,d\mu.$$
+For every $\mu\in[\mu_1,\mu_2]$, $\frac{d}{db}\bigl(\frac{b-c_\nu}{V(\mu)-b}\bigr)=\frac{V(\mu)-c_\nu}{(V(\mu)-b)^2}>0$, so $D_\nu(b)$ is strictly increasing in $b$. Since $b(t)$ is strictly decreasing in $t$, $f_\nu'(t)=-1/D_\nu(b(t))$ is strictly decreasing, so $f_\nu$ is strictly concave on $[t_1,T_\nu]$. Note that near $t=0$ ($b\uparrow V(\mu_2)$), $\psi(b,q)=\frac{2(V(\mu_2)-b)^{3/2}}{3\pi V'(\mu_2)}+O((V(\mu_2)-b)^{5/2})$, so $f_\nu$ is convex near $t=0$; accordingly we use only monotonicity of $f_\nu$ on $[0,t_1]$ and concavity strictly on $[t_1,T_\nu]$.
+
+Let $N_1:=\lfloor t_1+\tau\rfloor\ge0$ and $x_1:=N_1+1-\tau\in(t_1,t_1+1]$, and set $W_{\max}:=V(\mu_2)-V(\mu_1)=k^2(\sinh^2\mu_2-\sinh^2\mu_1)$. For any $b_1\in[c_\nu,V(\mu_1)]$ with $\delta:=\psi(b_1,q)-t_1\le1$, putting $\Delta:=V(\mu_1)-b_1\ge0$ and $W(\mu):=V(\mu)-V(\mu_1)\in[0,W_{\max}]$ gives
+$$1\ge\delta=\frac{1}{\pi}\int_{\mu_1}^{\mu_2}\frac{\Delta}{\sqrt{W(\mu)+\Delta}+\sqrt{W(\mu)}}\,d\mu\ge\frac{h}{\pi}\bigl(\sqrt{W_{\max}+\Delta}-\sqrt{W_{\max}}\bigr),$$
+hence $\Delta\le\frac{2\pi}{h}\sqrt{W_{\max}}+\frac{\pi^2}{h^2}$. Because $f_\nu(t_1)^2-f_\nu(\psi(b_1,q))^2=\Delta$ and $f_\nu(\psi(b_1,q))\ge0$, dividing by $2f_\nu(t_1)$ gives
+$$\frac12\bigl(f_\nu(t_1)-f_\nu(\psi(b_1,q))\bigr)\le\frac{\Delta}{2f_\nu(t_1)}\le\frac{\pi\sqrt{W_{\max}}}{h\,f_\nu(t_1)}+\frac{\pi^2}{2h^2 f_\nu(t_1)}.\tag{S1}$$
+
+We now bound $S_\nu-\int_0^{T_\nu}f_\nu(t)\,dt$ in both cases for $x_1$ relative to $T_\nu$:
+
+*Case 1: $x_1>T_\nu$.* Then $n_\nu=N_1$ and $T_\nu-t_1<x_1-t_1\le1$, so (S1) at $b_1=c_\nu$ (where $f_\nu(T_\nu)=0$) gives $\frac12 f_\nu(t_1)\le\frac{\pi\sqrt{W_{\max}}}{h\,f_\nu(t_1)}+\frac{\pi^2}{2h^2 f_\nu(t_1)}$. If $N_1=0$, then $S_\nu=0\le\int_0^{T_\nu}f_\nu+\tau f_\nu(0)$. If $N_1\ge1$, splitting $[0,T_\nu]=[0,1-\tau]\cup\bigcup_{n=2}^{N_1}[n-1-\tau,n-\tau]\cup[N_1-\tau,T_\nu]$ and using that $f_\nu$ is decreasing gives $f_\nu(1-\tau)-\int_0^{1-\tau}f_\nu\le\tau f_\nu(0)$ and $f_\nu(n-\tau)-\int_{n-1-\tau}^{n-\tau}f_\nu\le0$ for $2\le n\le N_1$, so $S_\nu-\int_0^{T_\nu}f_\nu\le\tau f_\nu(0)$. Adding $0\le-\frac12 f_\nu(t_1)+\frac{\pi\sqrt{W_{\max}}}{h\,f_\nu(t_1)}+\frac{\pi^2}{2h^2 f_\nu(t_1)}$ gives the desired pointwise bound.
+
+*Case 2: $x_1\le T_\nu$.* Then $n_\nu\ge N_1+1$ and $x_M:=n_\nu-\tau\in[x_1,T_\nu]$. On $[x_1,x_M]\subset[t_1,T_\nu]$, strict concavity of $f_\nu$ implies that the trapezoidal rule underestimates the integral (equality when $x_1=x_M$):
+$$\sum_{n=N_1+1}^{n_\nu}f_\nu(n-\tau)\le\int_{x_1}^{x_M}f_\nu(t)\,dt+\frac12 f_\nu(x_1)+\frac12 f_\nu(x_M).$$
+On $[x_M,T_\nu]$ of length $s:=T_\nu-x_M\in[0,1)$, strict concavity with $f_\nu(T_\nu)=0$ gives $\int_{x_M}^{T_\nu}f_\nu(t)\,dt\ge\frac{s}{2}f_\nu(x_M)$. Moreover, since $b_{n_\nu}\le V(\mu_1)$, for every $\mu\in[\mu_1,\mu_2]$ we have $\sqrt{V(\mu)-c_\nu}-\sqrt{V(\mu)-b_{n_\nu}}\ge\frac{b_{n_\nu}-c_\nu}{2\sqrt{V(\mu_2)-c_\nu}}=\frac{f_\nu(x_M)^2}{2f_\nu(0)}$, so integrating over $[\mu_1,\mu_2]$ gives $s=\psi(c_\nu,q)-\psi(b_{n_\nu},q)\ge\frac{h}{2\pi f_\nu(0)}f_\nu(x_M)^2$, i.e. $f_\nu(x_M)\le\sqrt{\frac{2\pi s}{h}f_\nu(0)}$. Maximizing $\frac{1-s}{2}\sqrt{2s}$ on $s\in[0,1]$ (attained at $s=\frac13$) yields
+$$\frac12 f_\nu(x_M)-\int_{x_M}^{T_\nu}f_\nu(t)\,dt\le\frac{1-s}{2}\sqrt{\frac{2\pi s}{h}f_\nu(0)}\le\frac{\sqrt{2}}{3\sqrt{3}}\sqrt{\frac{\pi}{h}}\sqrt{f_\nu(0)}.$$
+For the remaining turning-point block $\Delta_{\rm TP}(\nu):=\sum_{n=1}^{N_1}f_\nu(n-\tau)+\frac12 f_\nu(x_1)-\int_0^{x_1}f_\nu(t)\,dt$: if $N_1=0$, then $x_1=1-\tau$ and $\Delta_{\rm TP}(\nu)\le\frac12 f_\nu(x_1)-(1-\tau)f_\nu(x_1)\le\tau f_\nu(0)-\frac12 f_\nu(x_1)$; if $N_1\ge1$, splitting $[0,x_1]=[0,1-\tau]\cup\bigcup_{n=2}^{N_1}[n-1-\tau,n-\tau]\cup[N_1-\tau,N_1+1-\tau]$ and using monotonicity of $f_\nu$ gives
+$$\Delta_{\rm TP}(\nu)\le\tau f_\nu(1-\tau)+0+\left(\frac12 f_\nu(x_1)-f_\nu(x_1)\right)\le\tau f_\nu(0)-\frac12 f_\nu(x_1).$$
+Substituting $-\frac12 f_\nu(x_1)=-\frac12 f_\nu(t_1)+\frac12(f_\nu(t_1)-f_\nu(x_1))$ and applying (S1) at $b_1=\psi^{-1}(x_1)$ yields, in both Case 1 and Case 2,
+$$S_\nu-\int_0^{T_\nu}f_\nu(t)\,dt\le\tau f_\nu(0)-\frac12 f_\nu(t_1)+\frac{\sqrt{2}}{3\sqrt{3}}\sqrt{\frac{\pi}{h}}\sqrt{f_\nu(0)}+\frac{\pi\sqrt{W_{\max}}}{h\,f_\nu(t_1)}+\frac{\pi^2}{2h^2 f_\nu(t_1)}.$$
+
+Dividing by $\pi$, integrating over $\nu\in[0,2\pi]$, using $\sinh^2\mu_2-\sinh^2\mu_1=\frac12(\cosh 2\mu_2-\cosh 2\mu_1)\le h\sinh 2\mu_2$ so that $\frac{\sqrt{W_{\max}}}{h f_\nu(t_1)}\le\sqrt{\frac{\sinh 2\mu_2}{h}}\frac{1}{\sqrt{\sinh^2\mu_1+\sin^2\nu}}$, and adding the angular error bound $E_{\rm row}n_{\max}$ yields
+$$\mathcal{W}(k)-N(k)\ge\alpha k-\beta\sqrt{k}-\gamma-\frac{\eta}{k}.$$
+Finally, suppose $\alpha>0$ and let $k\ge k_0=\frac{\beta^2}{\alpha^2}+\frac{2\gamma}{\alpha}+\sqrt{\frac{2\eta}{\alpha}}$. Since $\beta,\gamma,\eta>0$, we have $k_0>\sqrt{2\eta/\alpha}$ (so $\eta/k_0<\sqrt{\alpha\eta/2}$) and $k_0>\beta^2/\alpha^2>\beta^2/(4\alpha^2)$. Thus $g(k):=\alpha k-\beta\sqrt{k}-\gamma-\eta/k$ satisfies $g'(k)=\alpha-\frac{\beta}{2\sqrt{k}}+\frac{\eta}{k^2}>0$ for all $k\ge k_0$, and by AM-GM ($\beta\sqrt{k_0}\le\frac{\alpha}{2}k_0+\frac{\beta^2}{2\alpha}$),
+$$g(k_0)\ge\frac{\alpha}{2}k_0-\frac{\beta^2}{2\alpha}-\gamma-\frac{\eta}{k_0}=\sqrt{\frac{\alpha\eta}{2}}-\frac{\eta}{k_0}>0.$$
+Hence $g(k)>0$ for every $k\ge k_0$.
 
 ```{=latex}
 \end{proof}
@@ -415,17 +448,19 @@ Collecting the $k$, $\sqrt{k}$, and constant terms gives $\mathcal{W}(k)-N(k)\ge
 \begin{proof}[Proof of Theorem \ref{thm:thin}]
 ```
 
-Fix $\mu_1=\frac12$. On a cell $h\in[h_a,h_b]\subset(0,H]$, we evaluate every quantity of Lemmas \ref{lem:thmW}, \ref{lem:radial-thin} and \ref{lem:thmW2} at its worst endpoint: $c_{\rm row}\ge c_0I(\mu_1+h_a)/\cosh(\mu_1+h_b)$, $I(\mu_2)\le I(\mu_1+h_b)$, $J_2(\mu_2)\le J_2(\mu_1+h_b)$, $\sinh\mu_2-\sinh\mu_1\le\sinh(\mu_1+h_b)-\sinh\mu_1$, and $\beta$ at $h_a$.
+Fix $\mu_1=\frac12$. On a cell $h\in[h_a,h_b]\subset(0,H]$, we evaluate every quantity of Lemmas \ref{lem:thmW}, \ref{lem:radial-thin} and \ref{lem:thmW2} at its worst endpoint: $c_{\rm row}\ge c_0I(\mu_1+h_a)/\cosh(\mu_1+h_b)$, $I(\mu_2)\le I(\mu_1+h_b)$, $J_2(\mu_2)\le J_2(\mu_1+h_b)$, $L(\mu_1)$ at $\mu_a$, $\sinh\mu_2-\sinh\mu_1\le\sinh(\mu_1+h_b)-\sinh\mu_1$, $\sinh 2\mu_2\le\sinh 2(\mu_1+h_b)$, and $\beta$, $\gamma$, $\eta$ at $h_a$.
 
-On the first cell $(0,h_{\min}]$, with box constants frozen on $(0,h_{\min}]$, inspect the $h$-dependence of $hK_W(h)$ and $hk_0(h)$: in Lemma \ref{lem:thmW}, $a(h)=c_{\rm row}-E_{\rm row}h$ is decreasing in $h$ and $b(h)=\frac{\pi^2}{2}h\tanh(\mu_1+h_{\min})$ is increasing in $h$, so $hK_W(h)=\frac{\pi R_+(h)}{\cosh(\mu_1+h_{\min})}$ is nonincreasing in $h$; in Lemma \ref{lem:thmW2}, $\beta^2\propto h^{-1}$ so $hk_0(h)=\frac{J_2(\mu_1+h_{\min})^2}{4\pi\alpha^2}+\frac{2\gamma}{\alpha}h$ is nondecreasing in $h$. Consequently, verifying $k_0(h_{\min})\le K_W(h_{\min})$ certifies $k_0(h)\le K_W(h)$, and hence (P) for all $k\ge0$, simultaneously for every $h\in(0,h_{\min}]$ including $h\to0^+$.
+On the first cell $(0,h_{\min}]$, with box constants frozen on $(0,h_{\min}]$, inspect the $h$-dependence of $hK_W(h)$ and $hk_0(h)$: in Lemma \ref{lem:thmW}, $a(h)=c_{\rm row}-E_{\rm row}h$ is decreasing in $h$ and $b(h)=\frac{\pi^2}{2}h\tanh(\mu_1+h_{\min})$ is increasing in $h$, so $hK_W(h)=\frac{\pi R_+(h)}{\cosh(\mu_1+h_{\min})}$ is nonincreasing in $h$; in Lemma \ref{lem:thmW2},
+$$hk_0(h)=\frac{2 J_2(\mu_1+h_{\min})^2}{27\pi\alpha^2}+\frac{2\bigl(h E_{\rm row}\tau+\sqrt{h\sinh 2(\mu_1+h_{\min})}\,L(\mu_1)\bigr)}{\alpha}+\sqrt{\frac{\pi L(\mu_1)}{\alpha}}$$
+is strictly increasing in $h$ (since $\alpha(h)$ is decreasing and positive while $h\gamma(h)$ is increasing). Consequently, verifying $k_0(h_{\min})\le K_W(h_{\min})$ certifies $k_0(h)\le K_W(h)$, and hence (P) for all $k\ge0$, simultaneously for every $h\in(0,h_{\min}]$ including $h\to0^+$.
 
-The zero-`libm` certifier `pass18_thin_limit_fixed_mu1_cert.c` runs this ladder with cell step $2.5\times10^{-4}$ up to $H=\delta_0=0.0305$, certifying $\tau^*(0.0305)\le0.348218584$ and $k_0\le K_W$ on $(0,h_{\min}]$ and every cell $(h_a,h_b]\subset(0,0.0305]$ with `nfail = 0` (and consistency check $c_{\rm row}(0.5)\ge1.809765470$, just below the pointwise value $1.809840844$). Beyond $h\approx0.0305$ the lower bound $K_W$ drops below $k_0$, so the finite-window certifier of Section 5 takes over at $h=0.03025<\delta_0$.
+The zero-`libm` certifier `pass18_thin_limit_fixed_mu1_cert.c` runs this ladder with cell step $2.5\times10^{-4}$ and certifies $\tau^*(0.03425)\le0.359687375$ and $k_0\le K_W$ on $(0,h_{\min}]$ and every cell $(h_a,h_b]\subset(0,0.03425]$ with `nfail = 0` (strictly covering $(0,0.0305]$ with $\tau^*(0.0305)\le0.348218584$ and consistency check $c_{\rm row}(0.5)\ge1.809765470$, just below the pointwise value $1.809840844$). Beyond $h=0.03425$ the lower bound $K_W$ drops below $k_0$, so the finite-window certifier of Section 5 takes over at $h=0.03025<0.0305<0.03425$.
 
 ```{=latex}
 \end{proof}
 ```
 
-The same cell scan with $\mu_1$ also varying in boxes of width $0.01$ shows, as a side result not used in Theorems \ref{thm:fixedmu1} and \ref{thm:box2d}, that (P) holds for $h\in(0,0.029]$ uniformly on $\mu_1\in[0.5,0.6]$.
+The same cell scan with $\mu_1$ also varying in boxes of width $0.01$ shows, as a side result not used in Theorems \ref{thm:fixedmu1} and \ref{thm:box2d}, that (P) holds for $h\in(0,0.033]$ uniformly on $\mu_1\in[0.5,0.6]$.
 
 # The large-frequency Langer tail {#sec.tail}
 
@@ -617,7 +652,7 @@ The script `code/build_certs.sh` builds the certifiers at both `-O0` and `-O2`, 
 - `code/pass18_goal2_driver.py`:  
   `5c0d98f1ff1274dafb661886280fa75ea73b64340dbe9abd9b0630381230c205`
 - `code/pass18_thin_limit_fixed_mu1_cert.c`:  
-  `9242b73f1399082f048a6dc6fa34778c98cba6ddfb6e4fa9dffee6c76771901c`
+  `082fd1ad3077ecc565daaf22b1c0035127771e461eefa4808befaa9fefa09e6b`
 - `code/data/v2_base_pass3_O2.txt`:  
   `f8c2029da0a72b850c79e48a0aa2093ee32b36e50c464dbb7899028bda9d2849`
 - `code/data/v2_base_pass5_0_16_O2.txt`:  
@@ -651,7 +686,7 @@ The script `code/build_certs.sh` builds the certifiers at both `-O0` and `-O2`, 
 - `code/data/pass15_box_k274_276_O2.txt`:  
   `ab0dbe6b4e7e59e1384d2790d7d378b3224da86c69c9554d5126f493a86998dc`
 - `code/data/pass18_goal1_mu1_050_060_O0.txt`:  
-  `0db324d760765b28177f3fcbf6c29b3cdf28bed006fd2dd02555e606a79f909b`
+  `018e2b6b406628aba6db1b896d2498280c1c63a92177278ae4e755fb944eb98e`
 - `code/data/pass16_thin_bridge_tail_mu1_05_O0.txt`:  
   `9bbb539888289aabc2843e6e739f7a049553b41fd98550bd7bddee0f545ef3b8`
 - `code/data/v2_tail_boxes_025_075_O2.txt`:  
@@ -755,6 +790,8 @@ Claude (Anthropic) and Gemini (Google) were used in December 2026, under the aut
 \newpage
 
 # Version history {#sec.history .unnumbered}
+
+**Version 2.1 (27 December 2026).** Repaired the proof of Lemma \ref{lem:thmW2} (Theorem $W''$) and the cell-level forbidden-zone test in `code/pass18_thin_limit_fixed_mu1_cert.c`: replaced the erroneous near-edge $\psi\sim\frac{h}{\pi}\sqrt{V(\mu_2)-b}$ concavity claim with an exact per-angle proof splitting at the turning-point threshold $t_1=\psi(V(\mu_1),q)$ (monotonicity on $[0,t_1]$ and strict concavity of $f_\nu$ on $[t_1,T_\nu]$), yielding $\beta=\frac{\sqrt{2}}{3\sqrt{3\pi h}}J_2(\mu_2)$, $\gamma=E_{\rm row}\tau+\sqrt{\frac{\sinh 2\mu_2}{h}}L(\mu_1)$, $\eta=\frac{\pi L(\mu_1)}{2h^2}$, and $k_0=\beta^2/\alpha^2+2\gamma/\alpha+\sqrt{2\eta/\alpha}$; required the lower bound $\ell_f(q_h)\ge H$ across each $q$-cell before setting $\phi_s=0$; re-certified `pass18` at `-O0`, `-O2`, and UBSan (byte-identical, zero `libm`, zero FMA, `nfail = 0`), extending the certified thin-ring reach at $\mu_1=\frac12$ to $\delta_0=0.03425$ (strictly covering $(0,0.0305]$) and on $\mu_1\in[0.5,0.6]$ to $0.033$; and updated the SHA-256 ledger and PDF.
 
 **Version 2.0 (19 December 2026).** Upgraded every numerical certificate in the proof chain (base constants, thin limit, large-frequency Langer tail, and finite windows) to standalone zero-`libm` hardware IEEE-754 directed-rounding C99 interval arithmetic (`code/iv_zerolibm.h`, zero `libm.so.6` linkage, `FMA=0`, `-O0 == -O2` byte-identical), fixing a 1-ulp outward-rounding sign defect in `Zup2`'s pole-crossing branch, upward-rounding `qmax`, and outward-widening non-dyadic decimal box endpoints. Wrote out explicit self-contained derivations of the thin-ring theorem (Section 3) and the Langer-Schwarzian tail (Section 4), tightened the title and scope framing to the exact proved slice and open box, and updated the archived certificate outputs, SHA-256 ledger, Lean `Stitch` constants, and both PDFs.
 
